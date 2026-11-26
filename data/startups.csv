@@ -1,0 +1,16 @@
+id,name,website,niche,notes
+langfuse,Langfuse,https://langfuse.com,AI Observability,Open-source LLM engineering & tracing platform
+firecrawl,Firecrawl,https://www.firecrawl.dev,AI Data & Scraping,Turn websites into LLM-ready markdown and structured data
+e2b,E2B,https://e2b.dev,AI Agent Infra,Cloud sandboxed code execution for AI agents
+trigger-dev,Trigger.dev,https://trigger.dev,Developer Tools,Open-source background jobs and AI workflow platform
+unkey,Unkey,https://www.unkey.com,Developer Tools,Open-source API key management and rate limiting
+mintlify,Mintlify,https://mintlify.com,DevDocs & AI,AI-native developer documentation platform
+resend,Resend,https://resend.com,Developer APIs,Developer-first email API with modern SDKs
+browserbase,Browserbase,https://www.browserbase.com,AI Agent Infra,Headless browser infrastructure for AI agents
+vapi,Vapi,https://vapi.ai,Voice AI,Developer platform for building voice AI agents
+dub,Dub,https://dub.co,Indie SaaS,Open-source link attribution and analytics platform
+rea,Rea,https://rea.tools,AI Agent Infra,"Reverse engineer anything with agents, from app behavior down to native binaries."
+hyperframes,Hyperframes,https://hyperframes.heygen.com,AI Agent Infra,"Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTM"
+n8n,N8N,https://n8n.io,AI Agent Infra,"Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integ"
+t3code,T3Code,https://t3.codes,AI Agent Infra,"The best way to control Claude Code, Codex and more from any computer or phone"
+dify,Dify,https://dify.ai,AI Observability,"Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-ho"

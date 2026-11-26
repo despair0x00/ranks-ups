@@ -1,0 +1,493 @@
+{
+  "generated_at": "2026-11-19T06:00:00Z",
+  "snapshot_date": "2026-11-19",
+  "previous_snapshot_date": null,
+  "methodology_version": "1.0",
+  "disclaimer": "Public Signal Estimate — scores reflect observable public web signals only and never private revenue or internal metrics.",
+  "total_startups": 9,
+  "movers": [],
+  "startups": [
+    {
+      "id": "langfuse",
+      "rank": 1,
+      "rank_change": "0",
+      "name": "Langfuse",
+      "website": "https://langfuse.com",
+      "niche": "AI Observability",
+      "notes": "Open-source LLM engineering & tracing platform",
+      "status": "ok",
+      "score": 88,
+      "score_delta": 0,
+      "monetization_label": "Public Signal Estimate",
+      "scores": {
+        "traction": 35,
+        "monetization": 30,
+        "outreach": 23
+      },
+      "score_breakdown": {
+        "traction": [
+          {"criterion": "Active Hiring / Careers Page", "earned": 12, "max": 12, "passed": true, "detail": "Careers page detected at /careers"},
+          {"criterion": "Blog / Changelog Updates", "earned": 10, "max": 10, "passed": true, "detail": "Active /blog and /changelog links found"},
+          {"criterion": "Community & Dev Ecosystem", "earned": 5, "max": 10, "passed": true, "detail": "GitHub repository linked"},
+          {"criterion": "Clear Value Proposition", "earned": 8, "max": 8, "passed": true, "detail": "Title, meta description, and H1 extracted"}
+        ],
+        "monetization": [
+          {"criterion": "Public Pricing Page", "earned": 15, "max": 15, "passed": true, "detail": "Pricing page reachable at /pricing"},
+          {"criterion": "Multiple Tiers & Enterprise Plan", "earned": 10, "max": 10, "passed": true, "detail": "Tiered pricing and enterprise cues detected"},
+          {"criterion": "Self-Serve Checkout / Trial Signals", "earned": 5, "max": 10, "passed": true, "detail": "Self-serve signup CTA detected"}
+        ],
+        "outreach": [
+          {"criterion": "Accessible Contact / About Page", "earned": 8, "max": 8, "passed": true, "detail": "About and contact paths accessible"},
+          {"criterion": "Founder / Team Visibility", "earned": 6, "max": 6, "passed": true, "detail": "Team & founder context visible"},
+          {"criterion": "Active X / LinkedIn / GitHub Links", "earned": 6, "max": 6, "passed": true, "detail": "GitHub, X, and LinkedIn links found"},
+          {"criterion": "Fresh Weekly Change Triggers", "earned": 3, "max": 5, "passed": true, "detail": "Active changelog signal on baseline"}
+        ]
+      },
+      "signals": {
+        "has_pricing": true,
+        "pricing_url": "https://langfuse.com/pricing",
+        "has_multiple_tiers": true,
+        "has_enterprise_plan": true,
+        "has_self_serve_checkout": true,
+        "has_careers": true,
+        "careers_url": "https://langfuse.com/careers",
+        "has_blog_or_changelog": true,
+        "blog_url": "https://langfuse.com/blog",
+        "has_about_or_contact": true,
+        "about_url": "https://langfuse.com/about",
+        "has_founder_or_team_visibility": true,
+        "social_links": {
+          "github": "https://github.com/langfuse/langfuse",
+          "x": "https://x.com/langfuse",
+          "linkedin": "https://www.linkedin.com/company/langfuse",
+          "discord_or_community": "",
+          "product_hunt": ""
+        },
+        "contact_email": "",
+        "meta_title": "Langfuse — Open Source LLM Engineering Platform",
+        "meta_description": "Traces, evals, prompt management and metrics to debug and improve your LLM application.",
+        "h1": "Open Source LLM Engineering Platform"
+      },
+      "weekly_changes": ["Baseline snapshot recorded"],
+      "outreach_angle": "Engage Langfuse on their open-source LLM observability momentum and active hiring.",
+      "enrichment_source": "deterministic",
+      "last_scraped_at": "2026-11-19T06:00:00Z"
+    },
+    {
+      "id": "resend",
+      "rank": 2,
+      "rank_change": "0",
+      "name": "Resend",
+      "website": "https://resend.com",
+      "niche": "Developer APIs",
+      "notes": "Developer-first email API with modern SDKs",
+      "status": "ok",
+      "score": 87,
+      "score_delta": 0,
+      "monetization_label": "Public Signal Estimate",
+      "scores": {
+        "traction": 35,
+        "monetization": 30,
+        "outreach": 22
+      },
+      "score_breakdown": {
+        "traction": [],
+        "monetization": [],
+        "outreach": []
+      },
+      "signals": {
+        "has_pricing": true,
+        "pricing_url": "https://resend.com/pricing",
+        "has_multiple_tiers": true,
+        "has_enterprise_plan": true,
+        "has_self_serve_checkout": true,
+        "has_careers": true,
+        "careers_url": "https://resend.com/careers",
+        "has_blog_or_changelog": true,
+        "blog_url": "https://resend.com/blog",
+        "has_about_or_contact": true,
+        "about_url": "https://resend.com/about",
+        "has_founder_or_team_visibility": true,
+        "social_links": {
+          "github": "https://github.com/resend",
+          "x": "https://x.com/resend",
+          "linkedin": "https://www.linkedin.com/company/resend",
+          "discord_or_community": "",
+          "product_hunt": ""
+        },
+        "contact_email": "",
+        "meta_title": "Resend · Email for developers",
+        "meta_description": "The best API to reach humans instead of spam folders.",
+        "h1": "Email for developers"
+      },
+      "weekly_changes": ["Baseline snapshot recorded"],
+      "outreach_angle": "Connect around developer API ergonomics and recent blog updates.",
+      "enrichment_source": "deterministic",
+      "last_scraped_at": "2026-11-19T06:00:00Z"
+    },
+    {
+      "id": "mintlify",
+      "rank": 3,
+      "rank_change": "0",
+      "name": "Mintlify",
+      "website": "https://mintlify.com",
+      "niche": "DevDocs & AI",
+      "notes": "AI-native developer documentation platform",
+      "status": "ok",
+      "score": 84,
+      "score_delta": 0,
+      "monetization_label": "Public Signal Estimate",
+      "scores": {
+        "traction": 32,
+        "monetization": 30,
+        "outreach": 22
+      },
+      "score_breakdown": {
+        "traction": [],
+        "monetization": [],
+        "outreach": []
+      },
+      "signals": {
+        "has_pricing": true,
+        "pricing_url": "https://mintlify.com/pricing",
+        "has_multiple_tiers": true,
+        "has_enterprise_plan": true,
+        "has_self_serve_checkout": true,
+        "has_careers": true,
+        "careers_url": "https://mintlify.com/careers",
+        "has_blog_or_changelog": true,
+        "blog_url": "https://mintlify.com/blog",
+        "has_about_or_contact": true,
+        "about_url": "https://mintlify.com/about",
+        "has_founder_or_team_visibility": true,
+        "social_links": {
+          "github": "https://github.com/mintlify",
+          "x": "https://x.com/mintlify",
+          "linkedin": "https://www.linkedin.com/company/mintlify",
+          "discord_or_community": "",
+          "product_hunt": ""
+        },
+        "contact_email": "",
+        "meta_title": "Mintlify — Beautiful documentation that converts users",
+        "meta_description": "Build the documentation you've always wanted. Beautiful out of the box, easy to maintain, and optimized for user engagement.",
+        "h1": "The intelligent documentation platform"
+      },
+      "weekly_changes": ["Baseline snapshot recorded"],
+      "outreach_angle": "Discuss developer onboarding and AI-native documentation workflows.",
+      "enrichment_source": "deterministic",
+      "last_scraped_at": "2026-11-19T06:00:00Z"
+    },
+    {
+      "id": "firecrawl",
+      "rank": 4,
+      "rank_change": "0",
+      "name": "Firecrawl",
+      "website": "https://www.firecrawl.dev",
+      "niche": "AI Data & Scraping",
+      "notes": "Turn websites into LLM-ready markdown and structured data",
+      "status": "ok",
+      "score": 81,
+      "score_delta": 0,
+      "monetization_label": "Public Signal Estimate",
+      "scores": {
+        "traction": 33,
+        "monetization": 28,
+        "outreach": 20
+      },
+      "score_breakdown": {
+        "traction": [],
+        "monetization": [],
+        "outreach": []
+      },
+      "signals": {
+        "has_pricing": true,
+        "pricing_url": "https://www.firecrawl.dev/pricing",
+        "has_multiple_tiers": true,
+        "has_enterprise_plan": false,
+        "has_self_serve_checkout": true,
+        "has_careers": false,
+        "careers_url": "",
+        "has_blog_or_changelog": true,
+        "blog_url": "https://www.firecrawl.dev/blog",
+        "has_about_or_contact": true,
+        "about_url": "https://www.firecrawl.dev/about",
+        "has_founder_or_team_visibility": true,
+        "social_links": {
+          "github": "https://github.com/mendableai/firecrawl",
+          "x": "https://x.com/firecrawl_dev",
+          "linkedin": "",
+          "discord_or_community": "https://discord.gg/gSmWdAkdwd",
+          "product_hunt": ""
+        },
+        "contact_email": "",
+        "meta_title": "Firecrawl - Turn websites into LLM-ready data",
+        "meta_description": "Crawl and convert any website into clean markdown or structured data for AI.",
+        "h1": "Turn websites into LLM-ready data"
+      },
+      "weekly_changes": ["Baseline snapshot recorded"],
+      "outreach_angle": "Pitch around LLM data ingestion pipelines and developer adoption.",
+      "enrichment_source": "deterministic",
+      "last_scraped_at": "2026-11-19T06:00:00Z"
+    },
+    {
+      "id": "trigger-dev",
+      "rank": 5,
+      "rank_change": "0",
+      "name": "Trigger.dev",
+      "website": "https://trigger.dev",
+      "niche": "Developer Tools",
+      "notes": "Open-source background jobs and AI workflow platform",
+      "status": "ok",
+      "score": 79,
+      "score_delta": 0,
+      "monetization_label": "Public Signal Estimate",
+      "scores": {
+        "traction": 32,
+        "monetization": 27,
+        "outreach": 20
+      },
+      "score_breakdown": {
+        "traction": [],
+        "monetization": [],
+        "outreach": []
+      },
+      "signals": {
+        "has_pricing": true,
+        "pricing_url": "https://trigger.dev/pricing",
+        "has_multiple_tiers": true,
+        "has_enterprise_plan": true,
+        "has_self_serve_checkout": true,
+        "has_careers": false,
+        "careers_url": "",
+        "has_blog_or_changelog": true,
+        "blog_url": "https://trigger.dev/blog",
+        "has_about_or_contact": true,
+        "about_url": "https://trigger.dev/about",
+        "has_founder_or_team_visibility": true,
+        "social_links": {
+          "github": "https://github.com/triggerdotdev/trigger.dev",
+          "x": "https://x.com/triggerdotdev",
+          "linkedin": "",
+          "discord_or_community": "https://trigger.dev/discord",
+          "product_hunt": ""
+        },
+        "contact_email": "",
+        "meta_title": "Trigger.dev - Open source background jobs",
+        "meta_description": "Build and deploy fully-managed long-running jobs with zero timeouts.",
+        "h1": "Build and deploy background jobs"
+      },
+      "weekly_changes": ["Baseline snapshot recorded"],
+      "outreach_angle": "Highlight workflow reliability and open-source developer community synergy.",
+      "enrichment_source": "deterministic",
+      "last_scraped_at": "2026-11-19T06:00:00Z"
+    },
+    {
+      "id": "e2b",
+      "rank": 6,
+      "rank_change": "0",
+      "name": "E2B",
+      "website": "https://e2b.dev",
+      "niche": "AI Agent Infra",
+      "notes": "Cloud sandboxed code execution for AI agents",
+      "status": "ok",
+      "score": 76,
+      "score_delta": 0,
+      "monetization_label": "Public Signal Estimate",
+      "scores": {
+        "traction": 31,
+        "monetization": 25,
+        "outreach": 20
+      },
+      "score_breakdown": {
+        "traction": [],
+        "monetization": [],
+        "outreach": []
+      },
+      "signals": {
+        "has_pricing": true,
+        "pricing_url": "https://e2b.dev/pricing",
+        "has_multiple_tiers": true,
+        "has_enterprise_plan": false,
+        "has_self_serve_checkout": true,
+        "has_careers": false,
+        "careers_url": "",
+        "has_blog_or_changelog": true,
+        "blog_url": "https://e2b.dev/blog",
+        "has_about_or_contact": true,
+        "about_url": "https://e2b.dev/about",
+        "has_founder_or_team_visibility": true,
+        "social_links": {
+          "github": "https://github.com/e2b-dev/e2b",
+          "x": "https://x.com/e2b_dev",
+          "linkedin": "https://www.linkedin.com/company/e2b-dev",
+          "discord_or_community": "https://discord.gg/U7KEcGErtQ",
+          "product_hunt": ""
+        },
+        "contact_email": "",
+        "meta_title": "E2B | Code Interpreting for AI apps",
+        "meta_description": "Open-source runtime for executing AI-generated code in secure cloud sandboxes.",
+        "h1": "Enterprise-grade AI Agent Sandboxes"
+      },
+      "weekly_changes": ["Baseline snapshot recorded"],
+      "outreach_angle": "Focus on secure agent execution infrastructure and developer adoption.",
+      "enrichment_source": "deterministic",
+      "last_scraped_at": "2026-11-19T06:00:00Z"
+    },
+    {
+      "id": "dub",
+      "rank": 7,
+      "rank_change": "0",
+      "name": "Dub",
+      "website": "https://dub.co",
+      "niche": "Indie SaaS",
+      "notes": "Open-source link attribution and analytics platform",
+      "status": "ok",
+      "score": 74,
+      "score_delta": 0,
+      "monetization_label": "Public Signal Estimate",
+      "scores": {
+        "traction": 28,
+        "monetization": 28,
+        "outreach": 18
+      },
+      "score_breakdown": {
+        "traction": [],
+        "monetization": [],
+        "outreach": []
+      },
+      "signals": {
+        "has_pricing": true,
+        "pricing_url": "https://dub.co/pricing",
+        "has_multiple_tiers": true,
+        "has_enterprise_plan": true,
+        "has_self_serve_checkout": true,
+        "has_careers": false,
+        "careers_url": "",
+        "has_blog_or_changelog": true,
+        "blog_url": "https://dub.co/blog",
+        "has_about_or_contact": false,
+        "about_url": "",
+        "has_founder_or_team_visibility": true,
+        "social_links": {
+          "github": "https://github.com/dubinc/dub",
+          "x": "https://x.com/dubdotco",
+          "linkedin": "https://www.linkedin.com/company/dubinc",
+          "discord_or_community": "",
+          "product_hunt": ""
+        },
+        "contact_email": "",
+        "meta_title": "Dub.co - Modern Link Attribution Platform",
+        "meta_description": "Open-source link management infrastructure for modern marketing teams.",
+        "h1": "Short links with superpowers"
+      },
+      "weekly_changes": ["Baseline snapshot recorded"],
+      "outreach_angle": "Connect around PLG attribution analytics and SaaS growth tooling.",
+      "enrichment_source": "deterministic",
+      "last_scraped_at": "2026-11-19T06:00:00Z"
+    },
+    {
+      "id": "vapi",
+      "rank": 8,
+      "rank_change": "0",
+      "name": "Vapi",
+      "website": "https://vapi.ai",
+      "niche": "Voice AI",
+      "notes": "Developer platform for building voice AI agents",
+      "status": "ok",
+      "score": 71,
+      "score_delta": 0,
+      "monetization_label": "Public Signal Estimate",
+      "scores": {
+        "traction": 27,
+        "monetization": 26,
+        "outreach": 18
+      },
+      "score_breakdown": {
+        "traction": [],
+        "monetization": [],
+        "outreach": []
+      },
+      "signals": {
+        "has_pricing": true,
+        "pricing_url": "https://vapi.ai/pricing",
+        "has_multiple_tiers": true,
+        "has_enterprise_plan": true,
+        "has_self_serve_checkout": true,
+        "has_careers": true,
+        "careers_url": "https://vapi.ai/careers",
+        "has_blog_or_changelog": false,
+        "blog_url": "",
+        "has_about_or_contact": false,
+        "about_url": "",
+        "has_founder_or_team_visibility": false,
+        "social_links": {
+          "github": "https://github.com/VapiAI",
+          "x": "https://x.com/Vapi_AI",
+          "linkedin": "https://www.linkedin.com/company/vapi-ai",
+          "discord_or_community": "https://discord.gg/pUFNcf2WmH",
+          "product_hunt": ""
+        },
+        "contact_email": "",
+        "meta_title": "Vapi - Build, test and deploy voice agents",
+        "meta_description": "Voice AI platform for developers to build, test, and deploy reliable voice agents.",
+        "h1": "Voice AI for developers"
+      },
+      "weekly_changes": ["Baseline snapshot recorded"],
+      "outreach_angle": "Explore voice AI agent latency/testing integrations.",
+      "enrichment_source": "deterministic",
+      "last_scraped_at": "2026-11-19T06:00:00Z"
+    },
+    {
+      "id": "unkey",
+      "rank": 9,
+      "rank_change": "0",
+      "name": "Unkey",
+      "website": "https://www.unkey.com",
+      "niche": "Developer Tools",
+      "notes": "Open-source API key management and rate limiting",
+      "status": "ok",
+      "score": 68,
+      "score_delta": 0,
+      "monetization_label": "Public Signal Estimate",
+      "scores": {
+        "traction": 26,
+        "monetization": 24,
+        "outreach": 18
+      },
+      "score_breakdown": {
+        "traction": [],
+        "monetization": [],
+        "outreach": []
+      },
+      "signals": {
+        "has_pricing": true,
+        "pricing_url": "https://www.unkey.com/pricing",
+        "has_multiple_tiers": true,
+        "has_enterprise_plan": false,
+        "has_self_serve_checkout": true,
+        "has_careers": false,
+        "careers_url": "",
+        "has_blog_or_changelog": true,
+        "blog_url": "https://www.unkey.com/blog",
+        "has_about_or_contact": false,
+        "about_url": "",
+        "has_founder_or_team_visibility": true,
+        "social_links": {
+          "github": "https://github.com/unkeyed/unkey",
+          "x": "https://x.com/unkeydev",
+          "linkedin": "",
+          "discord_or_community": "https://unkey.com/discord",
+          "product_hunt": ""
+        },
+        "contact_email": "",
+        "meta_title": "Unkey - Open Source API Management",
+        "meta_description": "Accelerate your API development with Unkey's open-source API key management and rate limiting.",
+        "h1": "Open source API authentication and authorization"
+      },
+      "weekly_changes": ["Baseline snapshot recorded"],
+      "outreach_angle": "Reach out regarding API monetization and developer DX tooling.",
+      "enrichment_source": "deterministic",
+      "last_scraped_at": "2026-11-19T06:00:00Z"
+    }
+  ]
+}

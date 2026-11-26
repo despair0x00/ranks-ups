@@ -1,0 +1,2065 @@
+{
+  "generated_at": "2026-11-26T09:32:59Z",
+  "snapshot_date": "2026-11-26",
+  "previous_snapshot_date": "2026-11-19",
+  "methodology_version": "1.0",
+  "disclaimer": "Public Signal Estimate — scores reflect observable public web signals only and never private revenue or internal metrics.",
+  "total_startups": 15,
+  "movers": [
+    {
+      "id": "dify",
+      "name": "Dify",
+      "rank": 4,
+      "rank_change": "NEW",
+      "score": 95,
+      "score_delta": 0,
+      "highlight": "Newly added to weekly tracker"
+    },
+    {
+      "id": "n8n",
+      "name": "N8N",
+      "rank": 8,
+      "rank_change": "NEW",
+      "score": 92,
+      "score_delta": 0,
+      "highlight": "Newly added to weekly tracker"
+    },
+    {
+      "id": "browserbase",
+      "name": "Browserbase",
+      "rank": 10,
+      "rank_change": "NEW",
+      "score": 89,
+      "score_delta": 0,
+      "highlight": "Newly added to weekly tracker"
+    },
+    {
+      "id": "hyperframes",
+      "name": "Hyperframes",
+      "rank": 13,
+      "rank_change": "NEW",
+      "score": 73,
+      "score_delta": 0,
+      "highlight": "Newly added to weekly tracker"
+    }
+  ],
+  "startups": [
+    {
+      "id": "langfuse",
+      "rank": 1,
+      "rank_change": "0",
+      "name": "Langfuse",
+      "website": "https://langfuse.com",
+      "niche": "AI Observability",
+      "notes": "Open-source LLM engineering & tracing platform",
+      "status": "ok",
+      "score": 100,
+      "score_delta": 12,
+      "monetization_label": "Public Signal Estimate",
+      "scores": {
+        "traction": 40,
+        "monetization": 35,
+        "outreach": 25
+      },
+      "score_breakdown": {
+        "traction": [
+          {
+            "criterion": "Active Hiring / Careers Page",
+            "earned": 12,
+            "max": 12,
+            "passed": true,
+            "detail": "Careers signal found (https://langfuse.com/careers)"
+          },
+          {
+            "criterion": "Blog / Changelog Updates",
+            "earned": 10,
+            "max": 10,
+            "passed": true,
+            "detail": "Updates detected (https://langfuse.com/blog)"
+          },
+          {
+            "criterion": "Community & Dev Ecosystem",
+            "earned": 10,
+            "max": 10,
+            "passed": true,
+            "detail": "Found GitHub, Community/PH"
+          },
+          {
+            "criterion": "Clear Value Proposition",
+            "earned": 8,
+            "max": 8,
+            "passed": true,
+            "detail": "Title (49c), description (179c), H1 (39c)"
+          }
+        ],
+        "monetization": [
+          {
+            "criterion": "Public Pricing Page",
+            "earned": 15,
+            "max": 15,
+            "passed": true,
+            "detail": "Pricing reachable (https://langfuse.com/pricing)"
+          },
+          {
+            "criterion": "Multiple Tiers & Enterprise Plan",
+            "earned": 10,
+            "max": 10,
+            "passed": true,
+            "detail": "Multi-tier and enterprise signals present"
+          },
+          {
+            "criterion": "Self-Serve Checkout / Trial Signals",
+            "earned": 10,
+            "max": 10,
+            "passed": true,
+            "detail": "2 self-serve SaaS conversion signal(s) detected"
+          }
+        ],
+        "outreach": [
+          {
+            "criterion": "Accessible Contact / About Page",
+            "earned": 8,
+            "max": 8,
+            "passed": true,
+            "detail": "Contact/About path found (support@langfuse.com)"
+          },
+          {
+            "criterion": "Founder / Team Visibility",
+            "earned": 6,
+            "max": 6,
+            "passed": true,
+            "detail": "Founder, team, or backing signals visible"
+          },
+          {
+            "criterion": "Active X / LinkedIn / GitHub Links",
+            "earned": 6,
+            "max": 6,
+            "passed": true,
+            "detail": "3 of 3 primary social/dev channels linked"
+          },
+          {
+            "criterion": "Fresh Weekly Change Triggers",
+            "earned": 5,
+            "max": 5,
+            "passed": true,
+            "detail": "Fresh weekly change or new entry trigger detected"
+          }
+        ]
+      },
+      "signals": {
+        "has_pricing": true,
+        "pricing_url": "https://langfuse.com/pricing",
+        "has_multiple_tiers": true,
+        "has_enterprise_plan": true,
+        "has_self_serve_checkout": true,
+        "has_careers": true,
+        "careers_url": "https://langfuse.com/careers",
+        "has_blog_or_changelog": true,
+        "blog_url": "https://langfuse.com/blog",
+        "has_about_or_contact": true,
+        "about_url": "https://langfuse.com/about",
+        "has_founder_or_team_visibility": true,
+        "social_links": {
+          "github": "https://github.com/langfuse/langfuse",
+          "x": "https://x.com/langfuse",
+          "linkedin": "https://www.linkedin.com/company/langfuse/",
+          "discord_or_community": "https://langfuse.com/discord",
+          "product_hunt": ""
+        },
+        "contact_email": "support@langfuse.com",
+        "meta_title": "Langfuse: Open Source Agent Evals & Observability",
+        "meta_description": "Trace, evaluate, and improve AI agents with one open platform. Use production data to understand behavior, collaborate on fixes, and ship better quality at lower cost and latency.",
+        "h1": "Open Source Agent Evals & Observability"
+      },
+      "weekly_changes": [
+        "Added Community link(s)"
+      ],
+      "outreach_angle": "Reach out to Langfuse (AI Observability) referencing their active hiring momentum and upmarket enterprise expansion. Timely trigger: added community link(s).",
+      "enrichment_source": "deterministic",
+      "last_scraped_at": "2026-11-26T09:32:59Z"
+    },
+    {
+      "id": "trigger-dev",
+      "rank": 2,
+      "rank_change": "+3",
+      "name": "Trigger.dev",
+      "website": "https://trigger.dev",
+      "niche": "Developer Tools",
+      "notes": "Open-source background jobs and AI workflow platform",
+      "status": "ok",
+      "score": 100,
+      "score_delta": 21,
+      "monetization_label": "Public Signal Estimate",
+      "scores": {
+        "traction": 40,
+        "monetization": 35,
+        "outreach": 25
+      },
+      "score_breakdown": {
+        "traction": [
+          {
+            "criterion": "Active Hiring / Careers Page",
+            "earned": 12,
+            "max": 12,
+            "passed": true,
+            "detail": "Careers signal found (https://trigger.dev/careers)"
+          },
+          {
+            "criterion": "Blog / Changelog Updates",
+            "earned": 10,
+            "max": 10,
+            "passed": true,
+            "detail": "Updates detected (https://trigger.dev/blog)"
+          },
+          {
+            "criterion": "Community & Dev Ecosystem",
+            "earned": 10,
+            "max": 10,
+            "passed": true,
+            "detail": "Found GitHub, Community/PH"
+          },
+          {
+            "criterion": "Clear Value Proposition",
+            "earned": 8,
+            "max": 8,
+            "passed": true,
+            "detail": "Title (60c), description (154c), H1 (48c)"
+          }
+        ],
+        "monetization": [
+          {
+            "criterion": "Public Pricing Page",
+            "earned": 15,
+            "max": 15,
+            "passed": true,
+            "detail": "Pricing reachable (https://trigger.dev/pricing)"
+          },
+          {
+            "criterion": "Multiple Tiers & Enterprise Plan",
+            "earned": 10,
+            "max": 10,
+            "passed": true,
+            "detail": "Multi-tier and enterprise signals present"
+          },
+          {
+            "criterion": "Self-Serve Checkout / Trial Signals",
+            "earned": 10,
+            "max": 10,
+            "passed": true,
+            "detail": "2 self-serve SaaS conversion signal(s) detected"
+          }
+        ],
+        "outreach": [
+          {
+            "criterion": "Accessible Contact / About Page",
+            "earned": 8,
+            "max": 8,
+            "passed": true,
+            "detail": "Contact/About path found (https://trigger.dev/contact)"
+          },
+          {
+            "criterion": "Founder / Team Visibility",
+            "earned": 6,
+            "max": 6,
+            "passed": true,
+            "detail": "Founder, team, or backing signals visible"
+          },
+          {
+            "criterion": "Active X / LinkedIn / GitHub Links",
+            "earned": 6,
+            "max": 6,
+            "passed": true,
+            "detail": "3 of 3 primary social/dev channels linked"
+          },
+          {
+            "criterion": "Fresh Weekly Change Triggers",
+            "earned": 5,
+            "max": 5,
+            "passed": true,
+            "detail": "Fresh weekly change or new entry trigger detected"
+          }
+        ]
+      },
+      "signals": {
+        "has_pricing": true,
+        "pricing_url": "https://trigger.dev/pricing",
+        "has_multiple_tiers": true,
+        "has_enterprise_plan": true,
+        "has_self_serve_checkout": true,
+        "has_careers": true,
+        "careers_url": "https://trigger.dev/careers",
+        "has_blog_or_changelog": true,
+        "blog_url": "https://trigger.dev/blog",
+        "has_about_or_contact": true,
+        "about_url": "https://trigger.dev/contact",
+        "has_founder_or_team_visibility": true,
+        "social_links": {
+          "github": "https://github.com/triggerdotdev/trigger.dev",
+          "x": "https://twitter.com/triggerdotdev",
+          "linkedin": "https://www.linkedin.com/company/triggerdotdev",
+          "discord_or_community": "https://trigger.dev/discord",
+          "product_hunt": ""
+        },
+        "contact_email": "",
+        "meta_title": "Trigger.dev | The open source platform for durable AI agents",
+        "meta_description": "Trigger.dev is the open source platform for durable AI agents and workflows in TypeScript. Long-running tasks with retries, queues, and LLM observability.",
+        "h1": "Build and deploy durable AI agents and workflows"
+      },
+      "weekly_changes": [
+        "Hiring page detected",
+        "Added LinkedIn link(s)"
+      ],
+      "outreach_angle": "Reach out to Trigger.dev (Developer Tools) referencing their active hiring momentum and upmarket enterprise expansion. Timely trigger: hiring page detected.",
+      "enrichment_source": "deterministic",
+      "last_scraped_at": "2026-11-26T09:32:59Z"
+    },
+    {
+      "id": "e2b",
+      "rank": 3,
+      "rank_change": "+3",
+      "name": "E2B",
+      "website": "https://e2b.dev",
+      "niche": "AI Agent Infra",
+      "notes": "Cloud sandboxed code execution for AI agents",
+      "status": "ok",
+      "score": 97,
+      "score_delta": 21,
+      "monetization_label": "Public Signal Estimate",
+      "scores": {
+        "traction": 37,
+        "monetization": 35,
+        "outreach": 25
+      },
+      "score_breakdown": {
+        "traction": [
+          {
+            "criterion": "Active Hiring / Careers Page",
+            "earned": 12,
+            "max": 12,
+            "passed": true,
+            "detail": "Careers signal found (https://e2b.dev/careers)"
+          },
+          {
+            "criterion": "Blog / Changelog Updates",
+            "earned": 7,
+            "max": 10,
+            "passed": true,
+            "detail": "Updates detected (https://e2b.dev/resources)"
+          },
+          {
+            "criterion": "Community & Dev Ecosystem",
+            "earned": 10,
+            "max": 10,
+            "passed": true,
+            "detail": "Found GitHub, Community/PH"
+          },
+          {
+            "criterion": "Clear Value Proposition",
+            "earned": 8,
+            "max": 8,
+            "passed": true,
+            "detail": "Title (35c), description (186c), H1 (26c)"
+          }
+        ],
+        "monetization": [
+          {
+            "criterion": "Public Pricing Page",
+            "earned": 15,
+            "max": 15,
+            "passed": true,
+            "detail": "Pricing reachable (https://e2b.dev/pricing)"
+          },
+          {
+            "criterion": "Multiple Tiers & Enterprise Plan",
+            "earned": 10,
+            "max": 10,
+            "passed": true,
+            "detail": "Multi-tier and enterprise signals present"
+          },
+          {
+            "criterion": "Self-Serve Checkout / Trial Signals",
+            "earned": 10,
+            "max": 10,
+            "passed": true,
+            "detail": "3 self-serve SaaS conversion signal(s) detected"
+          }
+        ],
+        "outreach": [
+          {
+            "criterion": "Accessible Contact / About Page",
+            "earned": 8,
+            "max": 8,
+            "passed": true,
+            "detail": "Contact/About path found (enterprise@e2b.dev)"
+          },
+          {
+            "criterion": "Founder / Team Visibility",
+            "earned": 6,
+            "max": 6,
+            "passed": true,
+            "detail": "Founder, team, or backing signals visible"
+          },
+          {
+            "criterion": "Active X / LinkedIn / GitHub Links",
+            "earned": 6,
+            "max": 6,
+            "passed": true,
+            "detail": "3 of 3 primary social/dev channels linked"
+          },
+          {
+            "criterion": "Fresh Weekly Change Triggers",
+            "earned": 5,
+            "max": 5,
+            "passed": true,
+            "detail": "Fresh weekly change or new entry trigger detected"
+          }
+        ]
+      },
+      "signals": {
+        "has_pricing": true,
+        "pricing_url": "https://e2b.dev/pricing",
+        "has_multiple_tiers": true,
+        "has_enterprise_plan": true,
+        "has_self_serve_checkout": true,
+        "has_careers": true,
+        "careers_url": "https://e2b.dev/careers",
+        "has_blog_or_changelog": true,
+        "blog_url": "https://e2b.dev/resources",
+        "has_about_or_contact": true,
+        "about_url": "https://e2b.dev/about",
+        "has_founder_or_team_visibility": true,
+        "social_links": {
+          "github": "https://github.com/e2b-dev/E2B",
+          "x": "https://x.com/e2b",
+          "linkedin": "https://www.linkedin.com/company/e2b-dev/",
+          "discord_or_community": "https://discord.gg/e2b",
+          "product_hunt": ""
+        },
+        "contact_email": "enterprise@e2b.dev",
+        "meta_title": "E2B | The Enterprise AI Agent Cloud",
+        "meta_description": "The AI Agent Cloud. An isolated machine for every AI agent: run code, browse, use tools, pause, fork. In our cloud or your AWS, GCP, or Azure account. 100K+ teams, 3B+ sandboxes started.",
+        "h1": "Every agent gets a machine"
+      },
+      "weekly_changes": [
+        "Hiring page detected",
+        "Added enterprise plan signals"
+      ],
+      "outreach_angle": "Reach out to E2B (AI Agent Infra) referencing their active hiring momentum and upmarket enterprise expansion. Timely trigger: hiring page detected.",
+      "enrichment_source": "deterministic",
+      "last_scraped_at": "2026-11-26T09:32:59Z"
+    },
+    {
+      "id": "dify",
+      "rank": 4,
+      "rank_change": "NEW",
+      "name": "Dify",
+      "website": "https://dify.ai",
+      "niche": "AI Observability",
+      "notes": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-ho",
+      "status": "ok",
+      "score": 95,
+      "score_delta": 0,
+      "monetization_label": "Public Signal Estimate",
+      "scores": {
+        "traction": 40,
+        "monetization": 30,
+        "outreach": 25
+      },
+      "score_breakdown": {
+        "traction": [
+          {
+            "criterion": "Active Hiring / Careers Page",
+            "earned": 12,
+            "max": 12,
+            "passed": true,
+            "detail": "Careers signal found (hiring text)"
+          },
+          {
+            "criterion": "Blog / Changelog Updates",
+            "earned": 10,
+            "max": 10,
+            "passed": true,
+            "detail": "Updates detected (https://dify.ai/blog)"
+          },
+          {
+            "criterion": "Community & Dev Ecosystem",
+            "earned": 10,
+            "max": 10,
+            "passed": true,
+            "detail": "Found GitHub, Community/PH"
+          },
+          {
+            "criterion": "Clear Value Proposition",
+            "earned": 8,
+            "max": 8,
+            "passed": true,
+            "detail": "Title (60c), description (173c), H1 (53c)"
+          }
+        ],
+        "monetization": [
+          {
+            "criterion": "Public Pricing Page",
+            "earned": 15,
+            "max": 15,
+            "passed": true,
+            "detail": "Pricing reachable (https://dify.ai/pricing)"
+          },
+          {
+            "criterion": "Multiple Tiers & Enterprise Plan",
+            "earned": 10,
+            "max": 10,
+            "passed": true,
+            "detail": "Multi-tier and enterprise signals present"
+          },
+          {
+            "criterion": "Self-Serve Checkout / Trial Signals",
+            "earned": 5,
+            "max": 10,
+            "passed": true,
+            "detail": "1 self-serve SaaS conversion signal(s) detected"
+          }
+        ],
+        "outreach": [
+          {
+            "criterion": "Accessible Contact / About Page",
+            "earned": 8,
+            "max": 8,
+            "passed": true,
+            "detail": "Contact/About path found (hello@dify.ai)"
+          },
+          {
+            "criterion": "Founder / Team Visibility",
+            "earned": 6,
+            "max": 6,
+            "passed": true,
+            "detail": "Founder, team, or backing signals visible"
+          },
+          {
+            "criterion": "Active X / LinkedIn / GitHub Links",
+            "earned": 6,
+            "max": 6,
+            "passed": true,
+            "detail": "3 of 3 primary social/dev channels linked"
+          },
+          {
+            "criterion": "Fresh Weekly Change Triggers",
+            "earned": 5,
+            "max": 5,
+            "passed": true,
+            "detail": "Fresh weekly change or new entry trigger detected"
+          }
+        ]
+      },
+      "signals": {
+        "has_pricing": true,
+        "pricing_url": "https://dify.ai/pricing",
+        "has_multiple_tiers": true,
+        "has_enterprise_plan": true,
+        "has_self_serve_checkout": true,
+        "has_careers": true,
+        "careers_url": "",
+        "has_blog_or_changelog": true,
+        "blog_url": "https://dify.ai/blog",
+        "has_about_or_contact": true,
+        "about_url": "https://dify.ai/about-us",
+        "has_founder_or_team_visibility": true,
+        "social_links": {
+          "github": "https://github.com/langgenius/dify",
+          "x": "https://x.com/dify_ai",
+          "linkedin": "https://www.linkedin.com/company/langgenius",
+          "discord_or_community": "https://discord.com/invite/FngNHpbcY7",
+          "product_hunt": ""
+        },
+        "contact_email": "hello@dify.ai",
+        "meta_title": "Dify - AI Agent Management Platform That Puts You in Control",
+        "meta_description": "Dify is the AI agent management platform that puts you in control. Build agents across teams, choose models and deployment, manage access, and monitor activity in real time.",
+        "h1": "AI Agent Management Platform that Puts You in Control"
+      },
+      "weekly_changes": [
+        "Newly added to weekly tracker"
+      ],
+      "outreach_angle": "Reach out to Dify (AI Observability) referencing their active hiring momentum and upmarket enterprise expansion. Timely trigger: newly added to weekly tracker.",
+      "enrichment_source": "deterministic",
+      "last_scraped_at": "2026-11-26T09:32:59Z"
+    },
+    {
+      "id": "dub",
+      "rank": 5,
+      "rank_change": "+2",
+      "name": "Dub",
+      "website": "https://dub.co",
+      "niche": "Indie SaaS",
+      "notes": "Open-source link attribution and analytics platform",
+      "status": "ok",
+      "score": 95,
+      "score_delta": 21,
+      "monetization_label": "Public Signal Estimate",
+      "scores": {
+        "traction": 40,
+        "monetization": 30,
+        "outreach": 25
+      },
+      "score_breakdown": {
+        "traction": [
+          {
+            "criterion": "Active Hiring / Careers Page",
+            "earned": 12,
+            "max": 12,
+            "passed": true,
+            "detail": "Careers signal found (https://dub.co/careers)"
+          },
+          {
+            "criterion": "Blog / Changelog Updates",
+            "earned": 10,
+            "max": 10,
+            "passed": true,
+            "detail": "Updates detected (https://dub.co/blog)"
+          },
+          {
+            "criterion": "Community & Dev Ecosystem",
+            "earned": 10,
+            "max": 10,
+            "passed": true,
+            "detail": "Found GitHub, Community/PH"
+          },
+          {
+            "criterion": "Clear Value Proposition",
+            "earned": 8,
+            "max": 8,
+            "passed": true,
+            "detail": "Title (42c), description (105c), H1 (24c)"
+          }
+        ],
+        "monetization": [
+          {
+            "criterion": "Public Pricing Page",
+            "earned": 15,
+            "max": 15,
+            "passed": true,
+            "detail": "Pricing reachable (https://dub.co/pricing)"
+          },
+          {
+            "criterion": "Multiple Tiers & Enterprise Plan",
+            "earned": 10,
+            "max": 10,
+            "passed": true,
+            "detail": "Multi-tier and enterprise signals present"
+          },
+          {
+            "criterion": "Self-Serve Checkout / Trial Signals",
+            "earned": 5,
+            "max": 10,
+            "passed": true,
+            "detail": "1 self-serve SaaS conversion signal(s) detected"
+          }
+        ],
+        "outreach": [
+          {
+            "criterion": "Accessible Contact / About Page",
+            "earned": 8,
+            "max": 8,
+            "passed": true,
+            "detail": "Contact/About path found (danielle@dub.co)"
+          },
+          {
+            "criterion": "Founder / Team Visibility",
+            "earned": 6,
+            "max": 6,
+            "passed": true,
+            "detail": "Founder, team, or backing signals visible"
+          },
+          {
+            "criterion": "Active X / LinkedIn / GitHub Links",
+            "earned": 6,
+            "max": 6,
+            "passed": true,
+            "detail": "3 of 3 primary social/dev channels linked"
+          },
+          {
+            "criterion": "Fresh Weekly Change Triggers",
+            "earned": 5,
+            "max": 5,
+            "passed": true,
+            "detail": "Fresh weekly change or new entry trigger detected"
+          }
+        ]
+      },
+      "signals": {
+        "has_pricing": true,
+        "pricing_url": "https://dub.co/pricing",
+        "has_multiple_tiers": true,
+        "has_enterprise_plan": true,
+        "has_self_serve_checkout": true,
+        "has_careers": true,
+        "careers_url": "https://dub.co/careers",
+        "has_blog_or_changelog": true,
+        "blog_url": "https://dub.co/blog",
+        "has_about_or_contact": true,
+        "about_url": "https://dub.co/about",
+        "has_founder_or_team_visibility": true,
+        "social_links": {
+          "github": "https://github.com/dubinc/dub",
+          "x": "https://twitter.com/dubdotco",
+          "linkedin": "https://www.linkedin.com/company/dubinc",
+          "discord_or_community": "",
+          "product_hunt": "https://www.producthunt.com/products/dub"
+        },
+        "contact_email": "danielle@dub.co",
+        "meta_title": "Dub - The Modern Link Attribution Platform",
+        "meta_description": "Dub is the modern link attribution platform for short links, conversion tracking, and affiliate programs.",
+        "h1": "Turn clicks into revenue"
+      },
+      "weekly_changes": [
+        "Hiring page detected",
+        "Added Product Hunt link(s)"
+      ],
+      "outreach_angle": "Reach out to Dub (Indie SaaS) referencing their active hiring momentum and upmarket enterprise expansion. Timely trigger: hiring page detected.",
+      "enrichment_source": "deterministic",
+      "last_scraped_at": "2026-11-26T09:32:59Z"
+    },
+    {
+      "id": "vapi",
+      "rank": 6,
+      "rank_change": "+2",
+      "name": "Vapi",
+      "website": "https://vapi.ai",
+      "niche": "Voice AI",
+      "notes": "Developer platform for building voice AI agents",
+      "status": "ok",
+      "score": 92,
+      "score_delta": 21,
+      "monetization_label": "Public Signal Estimate",
+      "scores": {
+        "traction": 40,
+        "monetization": 30,
+        "outreach": 22
+      },
+      "score_breakdown": {
+        "traction": [
+          {
+            "criterion": "Active Hiring / Careers Page",
+            "earned": 12,
+            "max": 12,
+            "passed": true,
+            "detail": "Careers signal found (https://vapi.ai/careers)"
+          },
+          {
+            "criterion": "Blog / Changelog Updates",
+            "earned": 10,
+            "max": 10,
+            "passed": true,
+            "detail": "Updates detected (https://vapi.ai/blog)"
+          },
+          {
+            "criterion": "Community & Dev Ecosystem",
+            "earned": 10,
+            "max": 10,
+            "passed": true,
+            "detail": "Found GitHub, Community/PH"
+          },
+          {
+            "criterion": "Clear Value Proposition",
+            "earned": 8,
+            "max": 8,
+            "passed": true,
+            "detail": "Title (37c), description (132c), H1 (25c)"
+          }
+        ],
+        "monetization": [
+          {
+            "criterion": "Public Pricing Page",
+            "earned": 15,
+            "max": 15,
+            "passed": true,
+            "detail": "Pricing reachable (https://vapi.ai/pricing)"
+          },
+          {
+            "criterion": "Multiple Tiers & Enterprise Plan",
+            "earned": 10,
+            "max": 10,
+            "passed": true,
+            "detail": "Multi-tier and enterprise signals present"
+          },
+          {
+            "criterion": "Self-Serve Checkout / Trial Signals",
+            "earned": 5,
+            "max": 10,
+            "passed": true,
+            "detail": "1 self-serve SaaS conversion signal(s) detected"
+          }
+        ],
+        "outreach": [
+          {
+            "criterion": "Accessible Contact / About Page",
+            "earned": 5,
+            "max": 8,
+            "passed": true,
+            "detail": "Contact/About path found (https://vapi.ai/sales)"
+          },
+          {
+            "criterion": "Founder / Team Visibility",
+            "earned": 6,
+            "max": 6,
+            "passed": true,
+            "detail": "Founder, team, or backing signals visible"
+          },
+          {
+            "criterion": "Active X / LinkedIn / GitHub Links",
+            "earned": 6,
+            "max": 6,
+            "passed": true,
+            "detail": "3 of 3 primary social/dev channels linked"
+          },
+          {
+            "criterion": "Fresh Weekly Change Triggers",
+            "earned": 5,
+            "max": 5,
+            "passed": true,
+            "detail": "Fresh weekly change or new entry trigger detected"
+          }
+        ]
+      },
+      "signals": {
+        "has_pricing": true,
+        "pricing_url": "https://vapi.ai/pricing",
+        "has_multiple_tiers": true,
+        "has_enterprise_plan": true,
+        "has_self_serve_checkout": true,
+        "has_careers": true,
+        "careers_url": "https://vapi.ai/careers",
+        "has_blog_or_changelog": true,
+        "blog_url": "https://vapi.ai/blog",
+        "has_about_or_contact": true,
+        "about_url": "https://vapi.ai/sales",
+        "has_founder_or_team_visibility": true,
+        "social_links": {
+          "github": "https://github.com/VapiAI",
+          "x": "https://x.com/Vapi_AI",
+          "linkedin": "https://www.linkedin.com/company/vapi-ai",
+          "discord_or_community": "https://vapi.ai/community",
+          "product_hunt": ""
+        },
+        "contact_email": "",
+        "meta_title": "Vapi - Build Advanced Voice AI Agents",
+        "meta_description": "Build, test, and deploy advanced voice AI agents in minutes with Vapi. The platform for developers creating conversational voice AI.",
+        "h1": "Voice agents for builders"
+      },
+      "weekly_changes": [
+        "Blog or changelog detected",
+        "Founder/team visibility detected"
+      ],
+      "outreach_angle": "Reach out to Vapi (Voice AI) referencing their active hiring momentum and upmarket enterprise expansion. Timely trigger: blog or changelog detected.",
+      "enrichment_source": "deterministic",
+      "last_scraped_at": "2026-11-26T09:32:59Z"
+    },
+    {
+      "id": "firecrawl",
+      "rank": 7,
+      "rank_change": "-3",
+      "name": "Firecrawl",
+      "website": "https://www.firecrawl.dev",
+      "niche": "AI Data & Scraping",
+      "notes": "Turn websites into LLM-ready markdown and structured data",
+      "status": "ok",
+      "score": 92,
+      "score_delta": 11,
+      "monetization_label": "Public Signal Estimate",
+      "scores": {
+        "traction": 37,
+        "monetization": 30,
+        "outreach": 25
+      },
+      "score_breakdown": {
+        "traction": [
+          {
+            "criterion": "Active Hiring / Careers Page",
+            "earned": 12,
+            "max": 12,
+            "passed": true,
+            "detail": "Careers signal found (https://www.firecrawl.dev/careers)"
+          },
+          {
+            "criterion": "Blog / Changelog Updates",
+            "earned": 7,
+            "max": 10,
+            "passed": true,
+            "detail": "Updates detected (https://www.firecrawl.dev/blog)"
+          },
+          {
+            "criterion": "Community & Dev Ecosystem",
+            "earned": 10,
+            "max": 10,
+            "passed": true,
+            "detail": "Found GitHub, Community/PH"
+          },
+          {
+            "criterion": "Clear Value Proposition",
+            "earned": 8,
+            "max": 8,
+            "passed": true,
+            "detail": "Title (50c), description (63c), H1 (52c)"
+          }
+        ],
+        "monetization": [
+          {
+            "criterion": "Public Pricing Page",
+            "earned": 15,
+            "max": 15,
+            "passed": true,
+            "detail": "Pricing reachable (https://www.firecrawl.dev/pricing)"
+          },
+          {
+            "criterion": "Multiple Tiers & Enterprise Plan",
+            "earned": 10,
+            "max": 10,
+            "passed": true,
+            "detail": "Multi-tier and enterprise signals present"
+          },
+          {
+            "criterion": "Self-Serve Checkout / Trial Signals",
+            "earned": 5,
+            "max": 10,
+            "passed": true,
+            "detail": "1 self-serve SaaS conversion signal(s) detected"
+          }
+        ],
+        "outreach": [
+          {
+            "criterion": "Accessible Contact / About Page",
+            "earned": 8,
+            "max": 8,
+            "passed": true,
+            "detail": "Contact/About path found (help@firecrawl.com)"
+          },
+          {
+            "criterion": "Founder / Team Visibility",
+            "earned": 6,
+            "max": 6,
+            "passed": true,
+            "detail": "Founder, team, or backing signals visible"
+          },
+          {
+            "criterion": "Active X / LinkedIn / GitHub Links",
+            "earned": 6,
+            "max": 6,
+            "passed": true,
+            "detail": "3 of 3 primary social/dev channels linked"
+          },
+          {
+            "criterion": "Fresh Weekly Change Triggers",
+            "earned": 5,
+            "max": 5,
+            "passed": true,
+            "detail": "Fresh weekly change or new entry trigger detected"
+          }
+        ]
+      },
+      "signals": {
+        "has_pricing": true,
+        "pricing_url": "https://www.firecrawl.dev/pricing",
+        "has_multiple_tiers": true,
+        "has_enterprise_plan": true,
+        "has_self_serve_checkout": true,
+        "has_careers": true,
+        "careers_url": "https://www.firecrawl.dev/careers",
+        "has_blog_or_changelog": true,
+        "blog_url": "https://www.firecrawl.dev/blog",
+        "has_about_or_contact": true,
+        "about_url": "https://www.firecrawl.dev/about",
+        "has_founder_or_team_visibility": true,
+        "social_links": {
+          "github": "https://github.com/firecrawl/firecrawl",
+          "x": "https://x.com/steipete/status/1965331270843728368",
+          "linkedin": "https://www.linkedin.com/company/firecrawl",
+          "discord_or_community": "https://discord.gg/firecrawl",
+          "product_hunt": ""
+        },
+        "contact_email": "help@firecrawl.com",
+        "meta_title": "Firecrawl | Knowledge Infrastructure for AI Agents",
+        "meta_description": "Supercharge your AI agents with data from the web and beyond. 🔥",
+        "h1": "Knowledge infrastructure to make your agents smarter"
+      },
+      "weekly_changes": [
+        "Hiring page detected",
+        "Added enterprise plan signals",
+        "Added LinkedIn link(s)"
+      ],
+      "outreach_angle": "Reach out to Firecrawl (AI Data & Scraping) referencing their active hiring momentum and upmarket enterprise expansion. Timely trigger: hiring page detected.",
+      "enrichment_source": "deterministic",
+      "last_scraped_at": "2026-11-26T09:32:59Z"
+    },
+    {
+      "id": "n8n",
+      "rank": 8,
+      "rank_change": "NEW",
+      "name": "N8N",
+      "website": "https://n8n.io",
+      "niche": "AI Agent Infra",
+      "notes": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integ",
+      "status": "ok",
+      "score": 92,
+      "score_delta": 0,
+      "monetization_label": "Public Signal Estimate",
+      "scores": {
+        "traction": 37,
+        "monetization": 30,
+        "outreach": 25
+      },
+      "score_breakdown": {
+        "traction": [
+          {
+            "criterion": "Active Hiring / Careers Page",
+            "earned": 12,
+            "max": 12,
+            "passed": true,
+            "detail": "Careers signal found (https://n8n.io/careers/)"
+          },
+          {
+            "criterion": "Blog / Changelog Updates",
+            "earned": 7,
+            "max": 10,
+            "passed": true,
+            "detail": "Updates detected (https://blog.n8n.io)"
+          },
+          {
+            "criterion": "Community & Dev Ecosystem",
+            "earned": 10,
+            "max": 10,
+            "passed": true,
+            "detail": "Found GitHub, Community/PH"
+          },
+          {
+            "criterion": "Clear Value Proposition",
+            "earned": 8,
+            "max": 8,
+            "passed": true,
+            "detail": "Title (37c), description (184c), H1 (91c)"
+          }
+        ],
+        "monetization": [
+          {
+            "criterion": "Public Pricing Page",
+            "earned": 15,
+            "max": 15,
+            "passed": true,
+            "detail": "Pricing reachable (https://n8n.io/pricing/)"
+          },
+          {
+            "criterion": "Multiple Tiers & Enterprise Plan",
+            "earned": 10,
+            "max": 10,
+            "passed": true,
+            "detail": "Multi-tier and enterprise signals present"
+          },
+          {
+            "criterion": "Self-Serve Checkout / Trial Signals",
+            "earned": 5,
+            "max": 10,
+            "passed": true,
+            "detail": "1 self-serve SaaS conversion signal(s) detected"
+          }
+        ],
+        "outreach": [
+          {
+            "criterion": "Accessible Contact / About Page",
+            "earned": 8,
+            "max": 8,
+            "passed": true,
+            "detail": "Contact/About path found (https://n8n.io/contact/)"
+          },
+          {
+            "criterion": "Founder / Team Visibility",
+            "earned": 6,
+            "max": 6,
+            "passed": true,
+            "detail": "Founder, team, or backing signals visible"
+          },
+          {
+            "criterion": "Active X / LinkedIn / GitHub Links",
+            "earned": 6,
+            "max": 6,
+            "passed": true,
+            "detail": "3 of 3 primary social/dev channels linked"
+          },
+          {
+            "criterion": "Fresh Weekly Change Triggers",
+            "earned": 5,
+            "max": 5,
+            "passed": true,
+            "detail": "Fresh weekly change or new entry trigger detected"
+          }
+        ]
+      },
+      "signals": {
+        "has_pricing": true,
+        "pricing_url": "https://n8n.io/pricing/",
+        "has_multiple_tiers": true,
+        "has_enterprise_plan": true,
+        "has_self_serve_checkout": true,
+        "has_careers": true,
+        "careers_url": "https://n8n.io/careers/",
+        "has_blog_or_changelog": true,
+        "blog_url": "https://blog.n8n.io",
+        "has_about_or_contact": true,
+        "about_url": "https://n8n.io/contact/",
+        "has_founder_or_team_visibility": true,
+        "social_links": {
+          "github": "https://github.com/n8n-io/n8n",
+          "x": "https://x.com/n8n_io",
+          "linkedin": "https://www.linkedin.com/company/n8n/",
+          "discord_or_community": "https://discord.gg/n8n",
+          "product_hunt": ""
+        },
+        "contact_email": "",
+        "meta_title": "AI Workflow Automation Platform - n8n",
+        "meta_description": "n8n is a workflow automation platform that uniquely combines AI capabilities with business process automation, giving technical teams the flexibility of code with the speed of no-code.",
+        "h1": "Build the agent. Understand its workflow. Build the agent. Understand its w o r k f l o w ."
+      },
+      "weekly_changes": [
+        "Newly added to weekly tracker"
+      ],
+      "outreach_angle": "Reach out to N8N (AI Agent Infra) referencing their active hiring momentum and upmarket enterprise expansion. Timely trigger: newly added to weekly tracker.",
+      "enrichment_source": "deterministic",
+      "last_scraped_at": "2026-11-26T09:32:59Z"
+    },
+    {
+      "id": "unkey",
+      "rank": 9,
+      "rank_change": "0",
+      "name": "Unkey",
+      "website": "https://www.unkey.com",
+      "niche": "Developer Tools",
+      "notes": "Open-source API key management and rate limiting",
+      "status": "ok",
+      "score": 91,
+      "score_delta": 23,
+      "monetization_label": "Public Signal Estimate",
+      "scores": {
+        "traction": 35,
+        "monetization": 35,
+        "outreach": 21
+      },
+      "score_breakdown": {
+        "traction": [
+          {
+            "criterion": "Active Hiring / Careers Page",
+            "earned": 12,
+            "max": 12,
+            "passed": true,
+            "detail": "Careers signal found (https://www.unkey.com/careers)"
+          },
+          {
+            "criterion": "Blog / Changelog Updates",
+            "earned": 10,
+            "max": 10,
+            "passed": true,
+            "detail": "Updates detected (https://www.unkey.com/blog)"
+          },
+          {
+            "criterion": "Community & Dev Ecosystem",
+            "earned": 5,
+            "max": 10,
+            "passed": true,
+            "detail": "Found Community/PH"
+          },
+          {
+            "criterion": "Clear Value Proposition",
+            "earned": 8,
+            "max": 8,
+            "passed": true,
+            "detail": "Title (46c), description (75c), H1 (38c)"
+          }
+        ],
+        "monetization": [
+          {
+            "criterion": "Public Pricing Page",
+            "earned": 15,
+            "max": 15,
+            "passed": true,
+            "detail": "Pricing reachable (https://www.unkey.com/pricing)"
+          },
+          {
+            "criterion": "Multiple Tiers & Enterprise Plan",
+            "earned": 10,
+            "max": 10,
+            "passed": true,
+            "detail": "Multi-tier and enterprise signals present"
+          },
+          {
+            "criterion": "Self-Serve Checkout / Trial Signals",
+            "earned": 10,
+            "max": 10,
+            "passed": true,
+            "detail": "2 self-serve SaaS conversion signal(s) detected"
+          }
+        ],
+        "outreach": [
+          {
+            "criterion": "Accessible Contact / About Page",
+            "earned": 8,
+            "max": 8,
+            "passed": true,
+            "detail": "Contact/About path found (support@unkey.com)"
+          },
+          {
+            "criterion": "Founder / Team Visibility",
+            "earned": 6,
+            "max": 6,
+            "passed": true,
+            "detail": "Founder, team, or backing signals visible"
+          },
+          {
+            "criterion": "Active X / LinkedIn / GitHub Links",
+            "earned": 2,
+            "max": 6,
+            "passed": true,
+            "detail": "1 of 3 primary social/dev channels linked"
+          },
+          {
+            "criterion": "Fresh Weekly Change Triggers",
+            "earned": 5,
+            "max": 5,
+            "passed": true,
+            "detail": "Fresh weekly change or new entry trigger detected"
+          }
+        ]
+      },
+      "signals": {
+        "has_pricing": true,
+        "pricing_url": "https://www.unkey.com/pricing",
+        "has_multiple_tiers": true,
+        "has_enterprise_plan": true,
+        "has_self_serve_checkout": true,
+        "has_careers": true,
+        "careers_url": "https://www.unkey.com/careers",
+        "has_blog_or_changelog": true,
+        "blog_url": "https://www.unkey.com/blog",
+        "has_about_or_contact": true,
+        "about_url": "https://www.unkey.com/about",
+        "has_founder_or_team_visibility": true,
+        "social_links": {
+          "github": "",
+          "x": "https://x.com/unkeydev",
+          "linkedin": "",
+          "discord_or_community": "https://unkey.com/discord",
+          "product_hunt": ""
+        },
+        "contact_email": "support@unkey.com",
+        "meta_title": "Unkey | The Developer Platform for Modern APIs",
+        "meta_description": "Unkey brings API deployment, gateways, and observability into one platform.",
+        "h1": "The Developer Platform for Modern APIs"
+      },
+      "weekly_changes": [
+        "Hiring page detected",
+        "Added enterprise plan signals"
+      ],
+      "outreach_angle": "Reach out to Unkey (Developer Tools) referencing their active hiring momentum and upmarket enterprise expansion. Timely trigger: hiring page detected.",
+      "enrichment_source": "deterministic",
+      "last_scraped_at": "2026-11-26T09:32:59Z"
+    },
+    {
+      "id": "browserbase",
+      "rank": 10,
+      "rank_change": "NEW",
+      "name": "Browserbase",
+      "website": "https://www.browserbase.com",
+      "niche": "AI Agent Infra",
+      "notes": "Headless browser infrastructure for AI agents",
+      "status": "ok",
+      "score": 89,
+      "score_delta": 0,
+      "monetization_label": "Public Signal Estimate",
+      "scores": {
+        "traction": 32,
+        "monetization": 35,
+        "outreach": 22
+      },
+      "score_breakdown": {
+        "traction": [
+          {
+            "criterion": "Active Hiring / Careers Page",
+            "earned": 12,
+            "max": 12,
+            "passed": true,
+            "detail": "Careers signal found (https://www.browserbase.com/careers)"
+          },
+          {
+            "criterion": "Blog / Changelog Updates",
+            "earned": 7,
+            "max": 10,
+            "passed": true,
+            "detail": "Updates detected (https://www.browserbase.com/blog)"
+          },
+          {
+            "criterion": "Community & Dev Ecosystem",
+            "earned": 5,
+            "max": 10,
+            "passed": true,
+            "detail": "Found GitHub"
+          },
+          {
+            "criterion": "Clear Value Proposition",
+            "earned": 8,
+            "max": 8,
+            "passed": true,
+            "detail": "Title (11c), description (41c), H1 (41c)"
+          }
+        ],
+        "monetization": [
+          {
+            "criterion": "Public Pricing Page",
+            "earned": 15,
+            "max": 15,
+            "passed": true,
+            "detail": "Pricing reachable (https://www.browserbase.com/pricing)"
+          },
+          {
+            "criterion": "Multiple Tiers & Enterprise Plan",
+            "earned": 10,
+            "max": 10,
+            "passed": true,
+            "detail": "Multi-tier and enterprise signals present"
+          },
+          {
+            "criterion": "Self-Serve Checkout / Trial Signals",
+            "earned": 10,
+            "max": 10,
+            "passed": true,
+            "detail": "3 self-serve SaaS conversion signal(s) detected"
+          }
+        ],
+        "outreach": [
+          {
+            "criterion": "Accessible Contact / About Page",
+            "earned": 5,
+            "max": 8,
+            "passed": true,
+            "detail": "Contact/About path found (https://www.browserbase.com/about)"
+          },
+          {
+            "criterion": "Founder / Team Visibility",
+            "earned": 6,
+            "max": 6,
+            "passed": true,
+            "detail": "Founder, team, or backing signals visible"
+          },
+          {
+            "criterion": "Active X / LinkedIn / GitHub Links",
+            "earned": 6,
+            "max": 6,
+            "passed": true,
+            "detail": "3 of 3 primary social/dev channels linked"
+          },
+          {
+            "criterion": "Fresh Weekly Change Triggers",
+            "earned": 5,
+            "max": 5,
+            "passed": true,
+            "detail": "Fresh weekly change or new entry trigger detected"
+          }
+        ]
+      },
+      "signals": {
+        "has_pricing": true,
+        "pricing_url": "https://www.browserbase.com/pricing",
+        "has_multiple_tiers": true,
+        "has_enterprise_plan": true,
+        "has_self_serve_checkout": true,
+        "has_careers": true,
+        "careers_url": "https://www.browserbase.com/careers",
+        "has_blog_or_changelog": true,
+        "blog_url": "https://www.browserbase.com/blog",
+        "has_about_or_contact": true,
+        "about_url": "https://www.browserbase.com/about",
+        "has_founder_or_team_visibility": true,
+        "social_links": {
+          "github": "https://github.com/browserbase",
+          "x": "https://x.com/browserbase",
+          "linkedin": "https://www.linkedin.com/company/browserbasehq/",
+          "discord_or_community": "",
+          "product_hunt": ""
+        },
+        "contact_email": "",
+        "meta_title": "Browserbase",
+        "meta_description": "Give your agents access to the whole web.",
+        "h1": "Give your agents access to the whole web."
+      },
+      "weekly_changes": [
+        "Newly added to weekly tracker"
+      ],
+      "outreach_angle": "Reach out to Browserbase (AI Agent Infra) referencing their active hiring momentum and upmarket enterprise expansion. Timely trigger: newly added to weekly tracker.",
+      "enrichment_source": "deterministic",
+      "last_scraped_at": "2026-11-26T09:32:59Z"
+    },
+    {
+      "id": "mintlify",
+      "rank": 11,
+      "rank_change": "-8",
+      "name": "Mintlify",
+      "website": "https://mintlify.com",
+      "niche": "DevDocs & AI",
+      "notes": "AI-native developer documentation platform",
+      "status": "ok",
+      "score": 87,
+      "score_delta": 3,
+      "monetization_label": "Public Signal Estimate",
+      "scores": {
+        "traction": 32,
+        "monetization": 35,
+        "outreach": 20
+      },
+      "score_breakdown": {
+        "traction": [
+          {
+            "criterion": "Active Hiring / Careers Page",
+            "earned": 12,
+            "max": 12,
+            "passed": true,
+            "detail": "Careers signal found (https://www.mintlify.com/careers)"
+          },
+          {
+            "criterion": "Blog / Changelog Updates",
+            "earned": 7,
+            "max": 10,
+            "passed": true,
+            "detail": "Updates detected (https://www.mintlify.com/blog)"
+          },
+          {
+            "criterion": "Community & Dev Ecosystem",
+            "earned": 5,
+            "max": 10,
+            "passed": true,
+            "detail": "Found GitHub"
+          },
+          {
+            "criterion": "Clear Value Proposition",
+            "earned": 8,
+            "max": 8,
+            "passed": true,
+            "detail": "Title (48c), description (66c), H1 (38c)"
+          }
+        ],
+        "monetization": [
+          {
+            "criterion": "Public Pricing Page",
+            "earned": 15,
+            "max": 15,
+            "passed": true,
+            "detail": "Pricing reachable (https://www.mintlify.com/pricing)"
+          },
+          {
+            "criterion": "Multiple Tiers & Enterprise Plan",
+            "earned": 10,
+            "max": 10,
+            "passed": true,
+            "detail": "Multi-tier and enterprise signals present"
+          },
+          {
+            "criterion": "Self-Serve Checkout / Trial Signals",
+            "earned": 10,
+            "max": 10,
+            "passed": true,
+            "detail": "2 self-serve SaaS conversion signal(s) detected"
+          }
+        ],
+        "outreach": [
+          {
+            "criterion": "Accessible Contact / About Page",
+            "earned": 8,
+            "max": 8,
+            "passed": true,
+            "detail": "Contact/About path found (https://www.mintlify.com/contact/sales)"
+          },
+          {
+            "criterion": "Founder / Team Visibility",
+            "earned": 6,
+            "max": 6,
+            "passed": true,
+            "detail": "Founder, team, or backing signals visible"
+          },
+          {
+            "criterion": "Active X / LinkedIn / GitHub Links",
+            "earned": 6,
+            "max": 6,
+            "passed": true,
+            "detail": "3 of 3 primary social/dev channels linked"
+          },
+          {
+            "criterion": "Fresh Weekly Change Triggers",
+            "earned": 0,
+            "max": 5,
+            "passed": false,
+            "detail": "No new weekly trigger detected"
+          }
+        ]
+      },
+      "signals": {
+        "has_pricing": true,
+        "pricing_url": "https://www.mintlify.com/pricing",
+        "has_multiple_tiers": true,
+        "has_enterprise_plan": true,
+        "has_self_serve_checkout": true,
+        "has_careers": true,
+        "careers_url": "https://www.mintlify.com/careers",
+        "has_blog_or_changelog": true,
+        "blog_url": "https://www.mintlify.com/blog",
+        "has_about_or_contact": true,
+        "about_url": "https://www.mintlify.com/contact/sales",
+        "has_founder_or_team_visibility": true,
+        "social_links": {
+          "github": "https://github.com/orgs/mintlify/discussions/categories/feature-requests",
+          "x": "https://x.com/mintlify",
+          "linkedin": "https://www.linkedin.com/company/mintlify/posts",
+          "discord_or_community": "",
+          "product_hunt": ""
+        },
+        "contact_email": "",
+        "meta_title": "Mintlify - The documentation platform for agents",
+        "meta_description": "Self-updating documentation for startups, enterprises, and agents.",
+        "h1": "The intelligent documentation platform"
+      },
+      "weekly_changes": [
+        "No structural signal changes vs. last week"
+      ],
+      "outreach_angle": "Reach out to Mintlify (DevDocs & AI) referencing their active hiring momentum and upmarket enterprise expansion.",
+      "enrichment_source": "deterministic",
+      "last_scraped_at": "2026-11-26T09:32:59Z"
+    },
+    {
+      "id": "resend",
+      "rank": 12,
+      "rank_change": "-10",
+      "name": "Resend",
+      "website": "https://resend.com",
+      "niche": "Developer APIs",
+      "notes": "Developer-first email API with modern SDKs",
+      "status": "ok",
+      "score": 82,
+      "score_delta": -5,
+      "monetization_label": "Public Signal Estimate",
+      "scores": {
+        "traction": 32,
+        "monetization": 30,
+        "outreach": 20
+      },
+      "score_breakdown": {
+        "traction": [
+          {
+            "criterion": "Active Hiring / Careers Page",
+            "earned": 12,
+            "max": 12,
+            "passed": true,
+            "detail": "Careers signal found (https://resend.com/careers)"
+          },
+          {
+            "criterion": "Blog / Changelog Updates",
+            "earned": 7,
+            "max": 10,
+            "passed": true,
+            "detail": "Updates detected (https://resend.com/blog)"
+          },
+          {
+            "criterion": "Community & Dev Ecosystem",
+            "earned": 5,
+            "max": 10,
+            "passed": true,
+            "detail": "Found GitHub"
+          },
+          {
+            "criterion": "Clear Value Proposition",
+            "earned": 8,
+            "max": 8,
+            "passed": true,
+            "detail": "Title (29c), description (106c), H1 (20c)"
+          }
+        ],
+        "monetization": [
+          {
+            "criterion": "Public Pricing Page",
+            "earned": 15,
+            "max": 15,
+            "passed": true,
+            "detail": "Pricing reachable (https://resend.com/pricing)"
+          },
+          {
+            "criterion": "Multiple Tiers & Enterprise Plan",
+            "earned": 10,
+            "max": 10,
+            "passed": true,
+            "detail": "Multi-tier and enterprise signals present"
+          },
+          {
+            "criterion": "Self-Serve Checkout / Trial Signals",
+            "earned": 5,
+            "max": 10,
+            "passed": true,
+            "detail": "1 self-serve SaaS conversion signal(s) detected"
+          }
+        ],
+        "outreach": [
+          {
+            "criterion": "Accessible Contact / About Page",
+            "earned": 8,
+            "max": 8,
+            "passed": true,
+            "detail": "Contact/About path found (onboarding@resend.dev)"
+          },
+          {
+            "criterion": "Founder / Team Visibility",
+            "earned": 6,
+            "max": 6,
+            "passed": true,
+            "detail": "Founder, team, or backing signals visible"
+          },
+          {
+            "criterion": "Active X / LinkedIn / GitHub Links",
+            "earned": 6,
+            "max": 6,
+            "passed": true,
+            "detail": "3 of 3 primary social/dev channels linked"
+          },
+          {
+            "criterion": "Fresh Weekly Change Triggers",
+            "earned": 0,
+            "max": 5,
+            "passed": false,
+            "detail": "No new weekly trigger detected"
+          }
+        ]
+      },
+      "signals": {
+        "has_pricing": true,
+        "pricing_url": "https://resend.com/pricing",
+        "has_multiple_tiers": true,
+        "has_enterprise_plan": true,
+        "has_self_serve_checkout": true,
+        "has_careers": true,
+        "careers_url": "https://resend.com/careers",
+        "has_blog_or_changelog": true,
+        "blog_url": "https://resend.com/blog",
+        "has_about_or_contact": true,
+        "about_url": "https://resend.com/about",
+        "has_founder_or_team_visibility": true,
+        "social_links": {
+          "github": "https://github.com/resend/resend-node-example",
+          "x": "https://x.com/resend",
+          "linkedin": "https://linkedin.com/company/resend",
+          "discord_or_community": "",
+          "product_hunt": ""
+        },
+        "contact_email": "onboarding@resend.dev",
+        "meta_title": "Resend · Email for developers",
+        "meta_description": "The best way to reach humans instead of spam folders. Deliver transactional and marketing emails at scale.",
+        "h1": "Email for developers"
+      },
+      "weekly_changes": [
+        "No structural signal changes vs. last week"
+      ],
+      "outreach_angle": "Reach out to Resend (Developer APIs) referencing their active hiring momentum and upmarket enterprise expansion.",
+      "enrichment_source": "deterministic",
+      "last_scraped_at": "2026-11-26T09:32:59Z"
+    },
+    {
+      "id": "hyperframes",
+      "rank": 13,
+      "rank_change": "NEW",
+      "name": "Hyperframes",
+      "website": "https://hyperframes.heygen.com",
+      "niche": "AI Agent Infra",
+      "notes": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTM",
+      "status": "ok",
+      "score": 73,
+      "score_delta": 0,
+      "monetization_label": "Public Signal Estimate",
+      "scores": {
+        "traction": 28,
+        "monetization": 30,
+        "outreach": 15
+      },
+      "score_breakdown": {
+        "traction": [
+          {
+            "criterion": "Active Hiring / Careers Page",
+            "earned": 0,
+            "max": 12,
+            "passed": false,
+            "detail": "No /careers or /jobs page detected"
+          },
+          {
+            "criterion": "Blog / Changelog Updates",
+            "earned": 10,
+            "max": 10,
+            "passed": true,
+            "detail": "Updates detected (https://hyperframes.studio/blog)"
+          },
+          {
+            "criterion": "Community & Dev Ecosystem",
+            "earned": 10,
+            "max": 10,
+            "passed": true,
+            "detail": "Found GitHub, Community/PH"
+          },
+          {
+            "criterion": "Clear Value Proposition",
+            "earned": 8,
+            "max": 8,
+            "passed": true,
+            "detail": "Title (43c), description (100c), H1 (31c)"
+          }
+        ],
+        "monetization": [
+          {
+            "criterion": "Public Pricing Page",
+            "earned": 15,
+            "max": 15,
+            "passed": true,
+            "detail": "Pricing reachable (pricing section)"
+          },
+          {
+            "criterion": "Multiple Tiers & Enterprise Plan",
+            "earned": 10,
+            "max": 10,
+            "passed": true,
+            "detail": "Multi-tier and enterprise signals present"
+          },
+          {
+            "criterion": "Self-Serve Checkout / Trial Signals",
+            "earned": 5,
+            "max": 10,
+            "passed": true,
+            "detail": "1 self-serve SaaS conversion signal(s) detected"
+          }
+        ],
+        "outreach": [
+          {
+            "criterion": "Accessible Contact / About Page",
+            "earned": 0,
+            "max": 8,
+            "passed": false,
+            "detail": "No public contact or about page detected"
+          },
+          {
+            "criterion": "Founder / Team Visibility",
+            "earned": 6,
+            "max": 6,
+            "passed": true,
+            "detail": "Founder, team, or backing signals visible"
+          },
+          {
+            "criterion": "Active X / LinkedIn / GitHub Links",
+            "earned": 4,
+            "max": 6,
+            "passed": true,
+            "detail": "2 of 3 primary social/dev channels linked"
+          },
+          {
+            "criterion": "Fresh Weekly Change Triggers",
+            "earned": 5,
+            "max": 5,
+            "passed": true,
+            "detail": "Fresh weekly change or new entry trigger detected"
+          }
+        ]
+      },
+      "signals": {
+        "has_pricing": true,
+        "pricing_url": "",
+        "has_multiple_tiers": true,
+        "has_enterprise_plan": true,
+        "has_self_serve_checkout": true,
+        "has_careers": false,
+        "careers_url": "",
+        "has_blog_or_changelog": true,
+        "blog_url": "https://hyperframes.studio/blog",
+        "has_about_or_contact": false,
+        "about_url": "",
+        "has_founder_or_team_visibility": true,
+        "social_links": {
+          "github": "https://github.com/heygen-com/hyperframes",
+          "x": "https://x.com/HyperFrames_",
+          "linkedin": "",
+          "discord_or_community": "https://discord.com/invite/xK4S8a6N5G",
+          "product_hunt": ""
+        },
+        "contact_email": "",
+        "meta_title": "HyperFrames: Make videos with your AI agent",
+        "meta_description": "Make videos with your AI agent. Install our open source skill: npx skills add heygen-com/hyperframes",
+        "h1": "Make videos with your AI agent."
+      },
+      "weekly_changes": [
+        "Newly added to weekly tracker"
+      ],
+      "outreach_angle": "Reach out to Hyperframes (AI Agent Infra) referencing their upmarket enterprise expansion and recent product/changelog updates. Timely trigger: newly added to weekly tracker.",
+      "enrichment_source": "deterministic",
+      "last_scraped_at": "2026-11-26T09:32:59Z"
+    },
+    {
+      "id": "rea",
+      "rank": 14,
+      "rank_change": "NEW",
+      "name": "Rea",
+      "website": "https://rea.tools",
+      "niche": "AI Agent Infra",
+      "notes": "Reverse engineer anything with agents, from app behavior down to native binaries.",
+      "status": "ok",
+      "score": 45,
+      "score_delta": 0,
+      "monetization_label": "Public Signal Estimate",
+      "scores": {
+        "traction": 25,
+        "monetization": 5,
+        "outreach": 15
+      },
+      "score_breakdown": {
+        "traction": [
+          {
+            "criterion": "Active Hiring / Careers Page",
+            "earned": 0,
+            "max": 12,
+            "passed": false,
+            "detail": "No /careers or /jobs page detected"
+          },
+          {
+            "criterion": "Blog / Changelog Updates",
+            "earned": 7,
+            "max": 10,
+            "passed": true,
+            "detail": "Updates detected (https://rea.tools/blog/)"
+          },
+          {
+            "criterion": "Community & Dev Ecosystem",
+            "earned": 10,
+            "max": 10,
+            "passed": true,
+            "detail": "Found GitHub, Community/PH"
+          },
+          {
+            "criterion": "Clear Value Proposition",
+            "earned": 8,
+            "max": 8,
+            "passed": true,
+            "detail": "Title (46c), description (135c), H1 (28c)"
+          }
+        ],
+        "monetization": [
+          {
+            "criterion": "Public Pricing Page",
+            "earned": 0,
+            "max": 15,
+            "passed": false,
+            "detail": "No public pricing page detected"
+          },
+          {
+            "criterion": "Multiple Tiers & Enterprise Plan",
+            "earned": 0,
+            "max": 10,
+            "passed": false,
+            "detail": "No clear multi-tier or enterprise cues"
+          },
+          {
+            "criterion": "Self-Serve Checkout / Trial Signals",
+            "earned": 5,
+            "max": 10,
+            "passed": true,
+            "detail": "1 self-serve SaaS conversion signal(s) detected"
+          }
+        ],
+        "outreach": [
+          {
+            "criterion": "Accessible Contact / About Page",
+            "earned": 0,
+            "max": 8,
+            "passed": false,
+            "detail": "No public contact or about page detected"
+          },
+          {
+            "criterion": "Founder / Team Visibility",
+            "earned": 6,
+            "max": 6,
+            "passed": true,
+            "detail": "Founder, team, or backing signals visible"
+          },
+          {
+            "criterion": "Active X / LinkedIn / GitHub Links",
+            "earned": 4,
+            "max": 6,
+            "passed": true,
+            "detail": "2 of 3 primary social/dev channels linked"
+          },
+          {
+            "criterion": "Fresh Weekly Change Triggers",
+            "earned": 5,
+            "max": 5,
+            "passed": true,
+            "detail": "Fresh weekly change or new entry trigger detected"
+          }
+        ]
+      },
+      "signals": {
+        "has_pricing": false,
+        "pricing_url": "",
+        "has_multiple_tiers": false,
+        "has_enterprise_plan": false,
+        "has_self_serve_checkout": true,
+        "has_careers": false,
+        "careers_url": "",
+        "has_blog_or_changelog": true,
+        "blog_url": "https://rea.tools/blog/",
+        "has_about_or_contact": false,
+        "about_url": "",
+        "has_founder_or_team_visibility": true,
+        "social_links": {
+          "github": "https://github.com/morluto/rea",
+          "x": "https://x.com/reatools",
+          "linkedin": "",
+          "discord_or_community": "https://discord.gg/GkcryMnJDM",
+          "product_hunt": ""
+        },
+        "contact_email": "",
+        "meta_title": "REA: Reverse Engineering for Your Coding Agent",
+        "meta_description": "Reverse engineer apps, binaries and browser behavior with your coding agent. Follow clear guides and try interactive examples with REA.",
+        "h1": "Find out how software works."
+      },
+      "weekly_changes": [
+        "Newly added to weekly tracker"
+      ],
+      "outreach_angle": "Reach out to Rea (AI Agent Infra) referencing their recent product/changelog updates. Timely trigger: newly added to weekly tracker.",
+      "enrichment_source": "deterministic",
+      "last_scraped_at": "2026-11-26T09:32:59Z"
+    },
+    {
+      "id": "t3code",
+      "rank": 15,
+      "rank_change": "NEW",
+      "name": "T3Code",
+      "website": "https://t3.codes",
+      "niche": "AI Agent Infra",
+      "notes": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "status": "ok",
+      "score": 38,
+      "score_delta": 0,
+      "monetization_label": "Public Signal Estimate",
+      "scores": {
+        "traction": 18,
+        "monetization": 5,
+        "outreach": 15
+      },
+      "score_breakdown": {
+        "traction": [
+          {
+            "criterion": "Active Hiring / Careers Page",
+            "earned": 0,
+            "max": 12,
+            "passed": false,
+            "detail": "No /careers or /jobs page detected"
+          },
+          {
+            "criterion": "Blog / Changelog Updates",
+            "earned": 0,
+            "max": 10,
+            "passed": false,
+            "detail": "No active /blog or changelog detected"
+          },
+          {
+            "criterion": "Community & Dev Ecosystem",
+            "earned": 10,
+            "max": 10,
+            "passed": true,
+            "detail": "Found GitHub, Community/PH"
+          },
+          {
+            "criterion": "Clear Value Proposition",
+            "earned": 8,
+            "max": 8,
+            "passed": true,
+            "detail": "Title (57c), description (57c), H1 (48c)"
+          }
+        ],
+        "monetization": [
+          {
+            "criterion": "Public Pricing Page",
+            "earned": 0,
+            "max": 15,
+            "passed": false,
+            "detail": "No public pricing page detected"
+          },
+          {
+            "criterion": "Multiple Tiers & Enterprise Plan",
+            "earned": 5,
+            "max": 10,
+            "passed": true,
+            "detail": "Partial tier/enterprise signals"
+          },
+          {
+            "criterion": "Self-Serve Checkout / Trial Signals",
+            "earned": 0,
+            "max": 10,
+            "passed": false,
+            "detail": "No clear self-serve signup or checkout CTA"
+          }
+        ],
+        "outreach": [
+          {
+            "criterion": "Accessible Contact / About Page",
+            "earned": 0,
+            "max": 8,
+            "passed": false,
+            "detail": "No public contact or about page detected"
+          },
+          {
+            "criterion": "Founder / Team Visibility",
+            "earned": 6,
+            "max": 6,
+            "passed": true,
+            "detail": "Founder, team, or backing signals visible"
+          },
+          {
+            "criterion": "Active X / LinkedIn / GitHub Links",
+            "earned": 4,
+            "max": 6,
+            "passed": true,
+            "detail": "2 of 3 primary social/dev channels linked"
+          },
+          {
+            "criterion": "Fresh Weekly Change Triggers",
+            "earned": 5,
+            "max": 5,
+            "passed": true,
+            "detail": "Fresh weekly change or new entry trigger detected"
+          }
+        ]
+      },
+      "signals": {
+        "has_pricing": false,
+        "pricing_url": "",
+        "has_multiple_tiers": true,
+        "has_enterprise_plan": false,
+        "has_self_serve_checkout": false,
+        "has_careers": false,
+        "careers_url": "",
+        "has_blog_or_changelog": false,
+        "blog_url": "",
+        "has_about_or_contact": false,
+        "about_url": "",
+        "has_founder_or_team_visibility": true,
+        "social_links": {
+          "github": "https://github.com/pingdotgg/t3code",
+          "x": "https://x.com/QuinnyPig/status/2089581739887014376",
+          "linkedin": "",
+          "discord_or_community": "https://discord.gg/jn4EGJjrvv",
+          "product_hunt": ""
+        },
+        "contact_email": "",
+        "meta_title": "T3 Code | The open-source control plane for coding agents",
+        "meta_description": "T3 Code. The open-source control plane for coding agents.",
+        "h1": "The open-source control plane for coding agents."
+      },
+      "weekly_changes": [
+        "Newly added to weekly tracker"
+      ],
+      "outreach_angle": "Introduce a focused value proposition tailored to T3Code's AI Agent Infra product positioning. Timely trigger: newly added to weekly tracker.",
+      "enrichment_source": "deterministic",
+      "last_scraped_at": "2026-11-26T09:32:59Z"
+    }
+  ]
+}

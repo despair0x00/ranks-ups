@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rank-Ups — Weekly Leaderboard</title>
+  <meta name="description" content="Zero-budget automated weekly grading of early-stage AI and indie startups based strictly on observable public web signals." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-layout" id="app-layout">
+    <!-- Floating Left Sidebar (dripit style) -->
+    <aside class="sidebar" id="sidebar" aria-label="Workspace navigation">
+      <button type="button" id="sidebar-collapse-btn" class="collapse-circle-btn" aria-label="Collapse sidebar" title="Toggle sidebar">
+        <span aria-hidden="true">&larr;</span>
+      </button>
+
+      <div class="sidebar-brand">
+        <span class="brand-wordmark">rank-<span class="brand-accent">ups</span></span>
+      </div>
+
+      <!-- Tracked Summary Box (Balance card style) -->
+      <div class="balance-card">
+        <span class="balance-label">Tracked</span>
+        <div class="balance-value-wrap">
+          <span class="coin-badge" aria-hidden="true">R</span>
+          <strong id="sidebar-tracked-count" class="balance-value">10</strong>
+        </div>
+      </div>
+
+      <!-- Primary Nav -->
+      <nav class="sidebar-nav" aria-label="Primary sections">
+        <button type="button" class="nav-btn active" data-nav="leaderboard">
+          <span class="nav-ico" aria-hidden="true">📊</span>
+          <span class="nav-lbl">Leaderboard</span>
+        </button>
+        <button type="button" class="nav-btn" data-nav="movers">
+          <span class="nav-ico" aria-hidden="true">⚡</span>
+          <span class="nav-lbl">Weekly Movers</span>
+        </button>
+        <button type="button" class="nav-btn" data-nav="new">
+          <span class="nav-ico" aria-hidden="true">✦</span>
+          <span class="nav-lbl">New Entrants</span>
+        </button>
+        <button type="button" class="nav-btn" data-nav="methodology">
+          <span class="nav-ico" aria-hidden="true">⚖</span>
+          <span class="nav-lbl">How Grading Works</span>
+        </button>
+      </nav>
+
+      <!-- Niche Quick Filters -->
+      <div class="sidebar-niches">
+        <div class="sidebar-niches-head">
+          <span>NICHES</span>
+          <button type="button" id="reset-niche-btn" class="niche-reset-btn">All</button>
+        </div>
+        <div id="sidebar-niche-list" class="niche-pills-list">
+          <!-- Populated by app.js -->
+        </div>
+      </div>
+
+      <!-- Bottom Light / Dark Segmented Toggle -->
+      <div class="sidebar-bottom">
+        <div class="theme-switch" role="group" aria-label="Color theme">
+          <button type="button" id="theme-light-btn" class="theme-opt">
+            <span aria-hidden="true">☀</span>
+            <span>Light</span>
+          </button>
+          <button type="button" id="theme-dark-btn" class="theme-opt active">
+            <span aria-hidden="true">☾</span>
+            <span>Dark</span>
+          </button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Content Canvas -->
+    <main class="main-canvas">
+      <div class="center-stage">
+        <!-- Top Header Row -->
+        <header class="stage-header">
+          <div class="stage-title-group">
+            <button type="button" id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Open menu">☰</button>
+            <h1 class="stage-title">Leaderboard</h1>
+          </div>
+          <div class="stage-meta-actions">
+            <span id="last-updated-pill" class="meta-chip">Last Updated: Loading...</span>
+            <button type="button" id="methodology-btn" class="meta-btn">How Grading Works</button>
+          </div>
+        </header>
+
+        <!-- This Week's Movers Highlight Bar -->
+        <section class="movers-strip" aria-label="This week's movers">
+          <span class="movers-strip-label">This Week's Movers</span>
+          <div id="movers-grid" class="movers-pills-row">
+            <!-- Populated by app.js -->
+          </div>
+        </section>
+
+        <!-- 3D Top-3 Podium Stage -->
+        <section class="podium-section" aria-label="Top 3 startups podium">
+          <div id="podium-grid" class="podium-stage">
+            <!-- Populated by app.js -->
+          </div>
+        </section>
+
+        <!-- Notched Leaderboard Card -->
+        <section class="leaderboard-panel" aria-label="Weekly startup leaderboard">
+          <div class="panel-notch" aria-hidden="true">
+            <span class="notch-dot"></span>
+          </div>
+
+          <div class="panel-top-row">
+            <div class="panel-title-wrap">
+              <span class="panel-cal-icon" aria-hidden="true">◫</span>
+              <div>
+                <h2 class="panel-title">Weekly Leaderboard</h2>
+                <p id="disclaimer-text" class="panel-sub">
+                  Public Signal Estimate — observable public web signals only
+                </p>
+              </div>
+            </div>
+
+            <!-- Segmented View Pill (Monthly | All Time style -> Weekly | Movers | New) -->
+            <div class="panel-tabs" id="quick-filter-pills" role="group" aria-label="Leaderboard view">
+              <button type="button" class="panel-tab active" data-view="all">Weekly</button>
+              <button type="button" class="panel-tab" data-view="movers">Movers</button>
+              <button type="button" class="panel-tab" data-view="new">New</button>
+            </div>
+          </div>
+
+          <!-- Search, Niche Filter & Sort Bar -->
+          <div class="filter-toolbar">
+            <div class="search-field">
+              <span class="search-ico" aria-hidden="true">⌕</span>
+              <label for="search-input" class="sr-only">Search startups</label>
+              <input
+                type="search"
+                id="search-input"
+                placeholder="Search startups, niches, or weekly changes..."
+                autocomplete="off"
+              />
+            </div>
+
+            <div class="select-pair">
+              <label for="niche-filter" class="sr-only">Filter by niche</label>
+              <select id="niche-filter" class="dark-select">
+                <option value="all">All Niches</option>
+              </select>
+
+              <label for="sort-select" class="sr-only">Sort startups</label>
+              <select id="sort-select" class="dark-select">
+                <option value="score">Sort: Total Score</option>
+                <option value="traction">Sort: Traction (40)</option>
+                <option value="monetization">Sort: Monetization (35)</option>
+                <option value="outreach">Sort: Outreach (25)</option>
+                <option value="movers">Sort: Rank Climb</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Ranked Startup Rows -->
+          <div id="rankings-list" class="rows-list" role="list">
+            <!-- Populated by app.js -->
+          </div>
+          <div id="empty-state" class="empty-state hidden">
+            No startups match your current search or niche filter.
+          </div>
+
+          <div class="panel-footer">
+            <span id="results-count">Loading startups...</span>
+            <span id="snapshot-compare-label">Comparing against prior weekly snapshot</span>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <!-- Startup Detail Drawer -->
+  <div id="detail-backdrop" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="detail-title">
+    <div class="drawer-panel">
+      <div class="drawer-header">
+        <div>
+          <div class="drawer-badges">
+            <span id="detail-rank-badge" class="rank-pill">#1</span>
+            <span id="detail-change-badge" class="delta-badge delta-flat">0</span>
+            <span id="detail-niche-badge" class="niche-badge">AI</span>
+            <span id="detail-status-badge" class="status-badge hidden">cached_retry</span>
+          </div>
+          <h2 id="detail-title" class="drawer-title">Startup Name</h2>
+          <p id="detail-notes" class="drawer-subtitle"></p>
+        </div>
+        <button type="button" id="close-detail-btn" class="close-btn" aria-label="Close startup details">&times;</button>
+      </div>
+
+      <div class="drawer-body">
+        <div class="detail-score-hero">
+          <div class="hero-total">
+            <span class="hero-label">Total Public Score</span>
+            <strong id="detail-total-score" class="hero-number">0</strong>
+            <span id="detail-score-delta" class="score-delta"></span>
+          </div>
+          <div class="hero-bars">
+            <div class="mini-bar-row">
+              <span>Traction</span>
+              <div class="progress-track"><div id="bar-traction" class="progress-fill fill-traction"></div></div>
+              <strong id="val-traction">0/40</strong>
+            </div>
+            <div class="mini-bar-row">
+              <span>Monetization <em class="est-tag">(Public Signal Est.)</em></span>
+              <div class="progress-track"><div id="bar-monetization" class="progress-fill fill-monetization"></div></div>
+              <strong id="val-monetization">0/35</strong>
+            </div>
+            <div class="mini-bar-row">
+              <span>Outreach</span>
+              <div class="progress-track"><div id="bar-outreach" class="progress-fill fill-outreach"></div></div>
+              <strong id="val-outreach">0/25</strong>
+            </div>
+          </div>
+        </div>
+
+        <section class="detail-block">
+          <h3>What Changed This Week</h3>
+          <ul id="detail-changes-list" class="changes-list"></ul>
+        </section>
+
+        <section class="detail-block">
+          <div class="block-heading-row">
+            <h3>Suggested Outreach Angle</h3>
+            <span id="detail-enrichment-tag" class="meta-chip">deterministic</span>
+          </div>
+          <p id="detail-outreach-angle" class="outreach-box"></p>
+        </section>
+
+        <section class="detail-block">
+          <h3>Why This Startup Received Its Score</h3>
+          <div id="detail-breakdown-container" class="breakdown-groups"></div>
+        </section>
+
+        <section class="detail-block">
+          <h3>Detected Public Links &amp; Metadata</h3>
+          <div id="detail-links-grid" class="links-grid"></div>
+          <div id="detail-meta-excerpt" class="meta-excerpt"></div>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <!-- How Grading Works Modal -->
+  <div id="methodology-backdrop" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="methodology-modal-title">
+    <div class="modal-panel">
+      <div class="drawer-header">
+        <div>
+          <span class="notice-badge">Transparent Methodology v1.0</span>
+          <h2 id="methodology-modal-title" class="drawer-title">How Rank-Ups Grades Startups</h2>
+        </div>
+        <button type="button" id="close-methodology-btn" class="close-btn" aria-label="Close methodology modal">&times;</button>
+      </div>
+      <div class="drawer-body methodology-body">
+        <p>
+          Every Monday at 06:00 UTC, our open Python pipeline inspects public web pages from
+          <code>data/startups.csv</code> with a polite 1.5-second delay between domains and a 10-second timeout.
+          If a site blocks or times out, we retain the previous week's cached signals and mark it <code>cached_retry</code>.
+        </p>
+
+        <div class="method-grid">
+          <div class="method-card">
+            <h4>1. Traction &amp; Market Signals (40 pts)</h4>
+            <ul>
+              <li><strong>Active Hiring / Careers Page (12 pts):</strong> Reachable <code>/careers</code>, <code>/jobs</code>, or ATS link.</li>
+              <li><strong>Blog / Changelog Updates (10 pts):</strong> Active <code>/blog</code> or <code>/changelog</code> with recent release cues.</li>
+              <li><strong>Community &amp; Dev Ecosystem (10 pts):</strong> Public GitHub repository (5) + Discord/Slack/Product Hunt (5).</li>
+              <li><strong>Clear Value Proposition (8 pts):</strong> Well-formed title (2), meta description (3), and H1 headline (3).</li>
+            </ul>
+          </div>
+          <div class="method-card">
+            <h4>2. Monetization Proxy (35 pts)</h4>
+            <p class="method-note">Labeled strictly as a <strong>Public Signal Estimate</strong>—never private revenue.</p>
+            <ul>
+              <li><strong>Public Pricing Page (15 pts):</strong> Observable <code>/pricing</code> page or public tier section.</li>
+              <li><strong>Multiple Tiers &amp; Enterprise (10 pts):</strong> Multi-tier currency/plan cues (5) + enterprise/SOC2 cues (5).</li>
+              <li><strong>Self-Serve Checkout / Trial (10 pts):</strong> Clear signup, free trial, Stripe, or API key conversion CTAs.</li>
+            </ul>
+          </div>
+          <div class="method-card">
+            <h4>3. Outreach Readiness (25 pts)</h4>
+            <ul>
+              <li><strong>Contact / About Page (8 pts):</strong> Reachable <code>/about</code> or <code>/contact</code> (5) + direct email/demo CTA (3).</li>
+              <li><strong>Founder / Team Visibility (6 pts):</strong> Public team, founder, or investor/backing context.</li>
+              <li><strong>X / LinkedIn / GitHub Links (6 pts):</strong> 2 pts per active public channel.</li>
+              <li><strong>Fresh Weekly Triggers (5 pts):</strong> Meaningful signal changes detected vs. prior snapshot.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
