@@ -1,45 +1,36 @@
 {
-  "generated_at": "2026-12-21T14:25:01Z",
-  "snapshot_date": "2026-12-21",
-  "previous_snapshot_date": "2026-12-15",
+  "generated_at": "2026-12-28T15:42:52Z",
+  "snapshot_date": "2026-12-28",
+  "previous_snapshot_date": "2026-12-21",
   "methodology_version": "1.0",
   "disclaimer": "Public Signal Estimate — scores reflect observable public web signals only and never private revenue or internal metrics.",
   "total_startups": 25,
   "movers": [
     {
-      "id": "langfuse",
-      "name": "Langfuse",
-      "rank": 5,
-      "rank_change": "-4",
-      "score": 90,
-      "score_delta": -5,
-      "highlight": "No structural signal changes vs. last week"
-    },
-    {
-      "id": "local-bakery",
-      "name": "Local Bakery",
-      "rank": 16,
-      "rank_change": "+2",
-      "score": 63,
-      "score_delta": 0,
-      "highlight": "No structural signal changes vs. last week"
-    },
-    {
       "id": "ai-filtered-hacker-news",
       "name": "AI-filtered Hacker News",
-      "rank": 22,
-      "rank_change": "-1",
-      "score": 38,
-      "score_delta": -7,
-      "highlight": "Hiring page no longer detected"
+      "rank": 24,
+      "rank_change": "-2",
+      "score": 28,
+      "score_delta": -10,
+      "highlight": "No structural signal changes vs. last week"
     },
     {
-      "id": "trigger-dev",
-      "name": "Trigger.dev",
-      "rank": 1,
-      "rank_change": "+1",
-      "score": 92,
+      "id": "t3code",
+      "name": "T3Code",
+      "rank": 22,
+      "rank_change": "+2",
+      "score": 33,
       "score_delta": 0,
+      "highlight": "No structural signal changes vs. last week"
+    },
+    {
+      "id": "snibl",
+      "name": "Snibl",
+      "rank": 23,
+      "rank_change": "0",
+      "score": 33,
+      "score_delta": -5,
       "highlight": "No structural signal changes vs. last week"
     }
   ],
@@ -47,7 +38,7 @@
     {
       "id": "trigger-dev",
       "rank": 1,
-      "rank_change": "+1",
+      "rank_change": "0",
       "name": "Trigger.dev",
       "website": "https://trigger.dev",
       "niche": "Developer Tools",
@@ -176,12 +167,12 @@
       ],
       "outreach_angle": "Reach out to Trigger.dev (Developer Tools) referencing their active hiring momentum and upmarket enterprise expansion.",
       "enrichment_source": "deterministic",
-      "last_scraped_at": "2026-12-21T14:25:01Z"
+      "last_scraped_at": "2026-12-28T15:42:52Z"
     },
     {
       "id": "e2b",
       "rank": 2,
-      "rank_change": "+1",
+      "rank_change": "0",
       "name": "E2B",
       "website": "https://e2b.dev",
       "niche": "AI Agent Infra",
@@ -310,12 +301,12 @@
       ],
       "outreach_angle": "Reach out to E2B (AI Agent Infra) referencing their active hiring momentum and upmarket enterprise expansion.",
       "enrichment_source": "deterministic",
-      "last_scraped_at": "2026-12-21T14:25:01Z"
+      "last_scraped_at": "2026-12-28T15:42:52Z"
     },
     {
       "id": "dify",
       "rank": 3,
-      "rank_change": "+1",
+      "rank_change": "0",
       "name": "Dify",
       "website": "https://dify.ai",
       "niche": "AI Observability",
@@ -444,12 +435,12 @@
       ],
       "outreach_angle": "Reach out to Dify (AI Observability) referencing their active hiring momentum and upmarket enterprise expansion.",
       "enrichment_source": "deterministic",
-      "last_scraped_at": "2026-12-21T14:25:01Z"
+      "last_scraped_at": "2026-12-28T15:42:52Z"
     },
     {
       "id": "dub",
       "rank": 4,
-      "rank_change": "+1",
+      "rank_change": "0",
       "name": "Dub",
       "website": "https://dub.co",
       "niche": "Indie SaaS",
@@ -578,19 +569,19 @@
       ],
       "outreach_angle": "Reach out to Dub (Indie SaaS) referencing their active hiring momentum and upmarket enterprise expansion.",
       "enrichment_source": "deterministic",
-      "last_scraped_at": "2026-12-21T14:25:01Z"
+      "last_scraped_at": "2026-12-28T15:42:52Z"
     },
     {
       "id": "langfuse",
       "rank": 5,
-      "rank_change": "-4",
+      "rank_change": "0",
       "name": "Langfuse",
       "website": "https://langfuse.com",
       "niche": "AI Observability",
       "notes": "Open-source LLM engineering & tracing platform",
       "status": "ok",
       "score": 90,
-      "score_delta": -5,
+      "score_delta": 0,
       "monetization_label": "Public Signal Estimate",
       "scores": {
         "traction": 40,
@@ -712,7 +703,7 @@
       ],
       "outreach_angle": "Reach out to Langfuse (AI Observability) referencing their active hiring momentum and upmarket enterprise expansion.",
       "enrichment_source": "deterministic",
-      "last_scraped_at": "2026-12-21T14:25:01Z"
+      "last_scraped_at": "2026-12-28T15:42:52Z"
     },
     {
       "id": "vapi",
@@ -846,7 +837,7 @@
       ],
       "outreach_angle": "Reach out to Vapi (Voice AI) referencing their active hiring momentum and upmarket enterprise expansion.",
       "enrichment_source": "deterministic",
-      "last_scraped_at": "2026-12-21T14:25:01Z"
+      "last_scraped_at": "2026-12-28T15:42:52Z"
     },
     {
       "id": "firecrawl",
@@ -980,7 +971,7 @@
       ],
       "outreach_angle": "Reach out to Firecrawl (AI Data & Scraping) referencing their active hiring momentum and upmarket enterprise expansion.",
       "enrichment_source": "deterministic",
-      "last_scraped_at": "2026-12-21T14:25:01Z"
+      "last_scraped_at": "2026-12-28T15:42:52Z"
     },
     {
       "id": "n8n",
@@ -1114,7 +1105,7 @@
       ],
       "outreach_angle": "Reach out to N8N (AI Agent Infra) referencing their active hiring momentum and upmarket enterprise expansion.",
       "enrichment_source": "deterministic",
-      "last_scraped_at": "2026-12-21T14:25:01Z"
+      "last_scraped_at": "2026-12-28T15:42:52Z"
     },
     {
       "id": "mintlify",
@@ -1248,7 +1239,7 @@
       ],
       "outreach_angle": "Reach out to Mintlify (DevDocs & AI) referencing their active hiring momentum and upmarket enterprise expansion.",
       "enrichment_source": "deterministic",
-      "last_scraped_at": "2026-12-21T14:25:01Z"
+      "last_scraped_at": "2026-12-28T15:42:52Z"
     },
     {
       "id": "unkey",
@@ -1382,7 +1373,7 @@
       ],
       "outreach_angle": "Reach out to Unkey (Developer Tools) referencing their active hiring momentum and upmarket enterprise expansion.",
       "enrichment_source": "deterministic",
-      "last_scraped_at": "2026-12-21T14:25:01Z"
+      "last_scraped_at": "2026-12-28T15:42:52Z"
     },
     {
       "id": "browserbase",
@@ -1516,7 +1507,7 @@
       ],
       "outreach_angle": "Reach out to Browserbase (AI Agent Infra) referencing their active hiring momentum and upmarket enterprise expansion.",
       "enrichment_source": "deterministic",
-      "last_scraped_at": "2026-12-21T14:25:01Z"
+      "last_scraped_at": "2026-12-28T15:42:52Z"
     },
     {
       "id": "onlook",
@@ -1650,7 +1641,7 @@
       ],
       "outreach_angle": "Reach out to Onlook (AI Coding) referencing their active hiring momentum and upmarket enterprise expansion.",
       "enrichment_source": "deterministic",
-      "last_scraped_at": "2026-12-21T14:25:01Z"
+      "last_scraped_at": "2026-12-28T15:42:52Z"
     },
     {
       "id": "resend",
@@ -1784,7 +1775,7 @@
       ],
       "outreach_angle": "Reach out to Resend (Developer APIs) referencing their active hiring momentum and upmarket enterprise expansion.",
       "enrichment_source": "deterministic",
-      "last_scraped_at": "2026-12-21T14:25:01Z"
+      "last_scraped_at": "2026-12-28T15:42:52Z"
     },
     {
       "id": "hyperframes-2",
@@ -1918,7 +1909,7 @@
       ],
       "outreach_angle": "Reach out to Hyperframes (AI Agent Infra) referencing their upmarket enterprise expansion and recent product/changelog updates.",
       "enrichment_source": "deterministic",
-      "last_scraped_at": "2026-12-21T14:25:01Z"
+      "last_scraped_at": "2026-12-28T15:42:52Z"
     },
     {
       "id": "hyperframes",
@@ -2052,12 +2043,12 @@
       ],
       "outreach_angle": "Reach out to Hyperframes (AI Agent Infra) referencing their upmarket enterprise expansion and recent product/changelog updates.",
       "enrichment_source": "deterministic",
-      "last_scraped_at": "2026-12-21T14:25:01Z"
+      "last_scraped_at": "2026-12-28T15:42:52Z"
     },
     {
       "id": "local-bakery",
       "rank": 16,
-      "rank_change": "+2",
+      "rank_change": "0",
       "name": "Local Bakery",
       "website": "https://localbakery.co",
       "niche": "AI Coding",
@@ -2186,19 +2177,19 @@
       ],
       "outreach_angle": "Reach out to Local Bakery (AI Coding) referencing their upmarket enterprise expansion and recent product/changelog updates.",
       "enrichment_source": "deterministic",
-      "last_scraped_at": "2026-12-21T14:25:01Z"
+      "last_scraped_at": "2026-12-28T15:42:52Z"
     },
     {
       "id": "hermes-agent",
       "rank": 17,
-      "rank_change": "-1",
+      "rank_change": "0",
       "name": "Hermes Agent",
       "website": "https://hermes-agent.nousresearch.com",
       "niche": "AI Agent Infra",
       "notes": "The agent that grows with you",
       "status": "ok",
       "score": 60,
-      "score_delta": -5,
+      "score_delta": 0,
       "monetization_label": "Public Signal Estimate",
       "scores": {
         "traction": 18,
@@ -2320,19 +2311,19 @@
       ],
       "outreach_angle": "Reach out to Hermes Agent (AI Agent Infra) referencing their upmarket enterprise expansion.",
       "enrichment_source": "deterministic",
-      "last_scraped_at": "2026-12-21T14:25:01Z"
+      "last_scraped_at": "2026-12-28T15:42:52Z"
     },
     {
       "id": "multiplayer-ai",
       "rank": 18,
-      "rank_change": "-1",
+      "rank_change": "0",
       "name": "Multiplayer AI",
       "website": "https://theoma.ai",
       "niche": "AI Agent Infra",
       "notes": "Agents that sits in channels and get operated by team",
       "status": "ok",
       "score": 59,
-      "score_delta": -5,
+      "score_delta": 0,
       "monetization_label": "Public Signal Estimate",
       "scores": {
         "traction": 18,
@@ -2454,7 +2445,7 @@
       ],
       "outreach_angle": "Reach out to Multiplayer AI (AI Agent Infra) referencing their self-serve PLG funnel and recent product/changelog updates.",
       "enrichment_source": "deterministic",
-      "last_scraped_at": "2026-12-21T14:25:01Z"
+      "last_scraped_at": "2026-12-28T15:42:52Z"
     },
     {
       "id": "aidevops",
@@ -2588,7 +2579,7 @@
       ],
       "outreach_angle": "Reach out to Aidevops (AI Agent Infra) referencing their upmarket enterprise expansion.",
       "enrichment_source": "deterministic",
-      "last_scraped_at": "2026-12-21T14:25:01Z"
+      "last_scraped_at": "2026-12-28T15:42:52Z"
     },
     {
       "id": "unsloth",
@@ -2722,12 +2713,12 @@
       ],
       "outreach_angle": "Reach out to Unsloth (AI Coding) referencing their recent product/changelog updates.",
       "enrichment_source": "deterministic",
-      "last_scraped_at": "2026-12-21T14:25:01Z"
+      "last_scraped_at": "2026-12-28T15:42:52Z"
     },
     {
       "id": "rea",
       "rank": 21,
-      "rank_change": "+1",
+      "rank_change": "0",
       "name": "Rea",
       "website": "https://rea.tools",
       "niche": "AI Agent Infra",
@@ -2856,24 +2847,24 @@
       ],
       "outreach_angle": "Reach out to Rea (AI Agent Infra) referencing their recent product/changelog updates.",
       "enrichment_source": "deterministic",
-      "last_scraped_at": "2026-12-21T14:25:01Z"
+      "last_scraped_at": "2026-12-28T15:42:52Z"
     },
     {
-      "id": "ai-filtered-hacker-news",
+      "id": "t3code",
       "rank": 22,
-      "rank_change": "-1",
-      "name": "AI-filtered Hacker News",
-      "website": "https://non-ai-hacker-news.maxharrison.me",
-      "niche": "Indie AI SaaS",
-      "notes": "AI-filtered Hacker News feed for the anxious-minded",
+      "rank_change": "+2",
+      "name": "T3Code",
+      "website": "https://t3.codes",
+      "niche": "AI Agent Infra",
+      "notes": "The best way to control Claude Code, Codex and more from any computer or phone",
       "status": "ok",
-      "score": 38,
-      "score_delta": -7,
+      "score": 33,
+      "score_delta": 0,
       "monetization_label": "Public Signal Estimate",
       "scores": {
-        "traction": 13,
-        "monetization": 10,
-        "outreach": 15
+        "traction": 18,
+        "monetization": 5,
+        "outreach": 10
       },
       "score_breakdown": {
         "traction": [
@@ -2893,17 +2884,17 @@
           },
           {
             "criterion": "Community & Dev Ecosystem",
-            "earned": 5,
+            "earned": 10,
             "max": 10,
             "passed": true,
-            "detail": "Found GitHub"
+            "detail": "Found GitHub, Community/PH"
           },
           {
             "criterion": "Clear Value Proposition",
             "earned": 8,
             "max": 8,
             "passed": true,
-            "detail": "Title (18c), description (57c), H1 (18c)"
+            "detail": "Title (44c), description (44c), H1 (35c)"
           }
         ],
         "monetization": [
@@ -2916,10 +2907,10 @@
           },
           {
             "criterion": "Multiple Tiers & Enterprise Plan",
-            "earned": 10,
+            "earned": 5,
             "max": 10,
             "passed": true,
-            "detail": "Multi-tier and enterprise signals present"
+            "detail": "Partial tier/enterprise signals"
           },
           {
             "criterion": "Self-Serve Checkout / Trial Signals",
@@ -2953,10 +2944,10 @@
           },
           {
             "criterion": "Fresh Weekly Change Triggers",
-            "earned": 5,
+            "earned": 0,
             "max": 5,
-            "passed": true,
-            "detail": "Fresh weekly change or new entry trigger detected"
+            "passed": false,
+            "detail": "No new weekly trigger detected"
           }
         ]
       },
@@ -2964,7 +2955,7 @@
         "has_pricing": false,
         "pricing_url": "",
         "has_multiple_tiers": true,
-        "has_enterprise_plan": true,
+        "has_enterprise_plan": false,
         "has_self_serve_checkout": false,
         "has_careers": false,
         "careers_url": "",
@@ -2974,24 +2965,23 @@
         "about_url": "",
         "has_founder_or_team_visibility": true,
         "social_links": {
-          "github": "https://github.com/wojfil/iskierka",
-          "x": "https://twitter.com/arthurmensch/status/2134902728568774739",
+          "github": "https://github.com/pingdotgg/t3code",
+          "x": "https://x.com/mvanhorn/status/2122862147554447803",
           "linkedin": "",
-          "discord_or_community": "",
+          "discord_or_community": "https://discord.gg/jn4EGJjrvv",
           "product_hunt": ""
         },
         "contact_email": "",
-        "meta_title": "Non-AI Hacker News",
-        "meta_description": "The Hacker News front page with the AI stories taken out.",
-        "h1": "Non-AI Hacker News"
+        "meta_title": "T3 Code | The best way to manage your agents",
+        "meta_description": "T3 Code. The best way to manage your agents.",
+        "h1": "The best way to manage your agents."
       },
       "weekly_changes": [
-        "Hiring page no longer detected",
-        "Added multi-tier pricing signals"
+        "No structural signal changes vs. last week"
       ],
-      "outreach_angle": "Reach out to AI-filtered Hacker News (Indie AI SaaS) referencing their upmarket enterprise expansion. Timely trigger: hiring page no longer detected.",
+      "outreach_angle": "Introduce a focused value proposition tailored to T3Code's AI Agent Infra product positioning.",
       "enrichment_source": "deterministic",
-      "last_scraped_at": "2026-12-21T14:25:01Z"
+      "last_scraped_at": "2026-12-28T15:42:52Z"
     },
     {
       "id": "snibl",
@@ -3002,13 +2992,13 @@
       "niche": "Indie AI SaaS",
       "notes": "Save highlighted text from any app, then ask AI about it",
       "status": "ok",
-      "score": 38,
-      "score_delta": 4,
+      "score": 33,
+      "score_delta": -5,
       "monetization_label": "Public Signal Estimate",
       "scores": {
         "traction": 8,
         "monetization": 25,
-        "outreach": 5
+        "outreach": 0
       },
       "score_breakdown": {
         "traction": [
@@ -3088,10 +3078,10 @@
           },
           {
             "criterion": "Fresh Weekly Change Triggers",
-            "earned": 5,
+            "earned": 0,
             "max": 5,
-            "passed": true,
-            "detail": "Fresh weekly change or new entry trigger detected"
+            "passed": false,
+            "detail": "No new weekly trigger detected"
           }
         ]
       },
@@ -3121,26 +3111,26 @@
         "h1": "Read, learn, and retain what matters."
       },
       "weekly_changes": [
-        "Added enterprise plan signals"
+        "No structural signal changes vs. last week"
       ],
-      "outreach_angle": "Reach out to Snibl (Indie AI SaaS) referencing their upmarket enterprise expansion. Timely trigger: added enterprise plan signals.",
+      "outreach_angle": "Reach out to Snibl (Indie AI SaaS) referencing their upmarket enterprise expansion.",
       "enrichment_source": "deterministic",
-      "last_scraped_at": "2026-12-21T14:25:01Z"
+      "last_scraped_at": "2026-12-28T15:42:52Z"
     },
     {
-      "id": "t3code",
+      "id": "ai-filtered-hacker-news",
       "rank": 24,
-      "rank_change": "0",
-      "name": "T3Code",
-      "website": "https://t3.codes",
-      "niche": "AI Agent Infra",
-      "notes": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "rank_change": "-2",
+      "name": "AI-filtered Hacker News",
+      "website": "https://non-ai-hacker-news.maxharrison.me",
+      "niche": "Indie AI SaaS",
+      "notes": "AI-filtered Hacker News feed for the anxious-minded",
       "status": "ok",
-      "score": 33,
-      "score_delta": 0,
+      "score": 28,
+      "score_delta": -10,
       "monetization_label": "Public Signal Estimate",
       "scores": {
-        "traction": 18,
+        "traction": 13,
         "monetization": 5,
         "outreach": 10
       },
@@ -3162,17 +3152,17 @@
           },
           {
             "criterion": "Community & Dev Ecosystem",
-            "earned": 10,
+            "earned": 5,
             "max": 10,
             "passed": true,
-            "detail": "Found GitHub, Community/PH"
+            "detail": "Found GitHub"
           },
           {
             "criterion": "Clear Value Proposition",
             "earned": 8,
             "max": 8,
             "passed": true,
-            "detail": "Title (57c), description (57c), H1 (48c)"
+            "detail": "Title (18c), description (57c), H1 (18c)"
           }
         ],
         "monetization": [
@@ -3243,23 +3233,23 @@
         "about_url": "",
         "has_founder_or_team_visibility": true,
         "social_links": {
-          "github": "https://github.com/pingdotgg/t3code",
-          "x": "https://x.com/QuinnyPig/status/2089581739887014376",
+          "github": "https://github.com/polius/fsend",
+          "x": "https://twitter.com/centendwiz/status/2137249654743941211",
           "linkedin": "",
-          "discord_or_community": "https://discord.gg/jn4EGJjrvv",
+          "discord_or_community": "",
           "product_hunt": ""
         },
         "contact_email": "",
-        "meta_title": "T3 Code | The open-source control plane for coding agents",
-        "meta_description": "T3 Code. The open-source control plane for coding agents.",
-        "h1": "The open-source control plane for coding agents."
+        "meta_title": "Non-AI Hacker News",
+        "meta_description": "The Hacker News front page with the AI stories taken out.",
+        "h1": "Non-AI Hacker News"
       },
       "weekly_changes": [
         "No structural signal changes vs. last week"
       ],
-      "outreach_angle": "Introduce a focused value proposition tailored to T3Code's AI Agent Infra product positioning.",
+      "outreach_angle": "Introduce a focused value proposition tailored to AI-filtered Hacker News's Indie AI SaaS product positioning.",
       "enrichment_source": "deterministic",
-      "last_scraped_at": "2026-12-21T14:25:01Z"
+      "last_scraped_at": "2026-12-28T15:42:52Z"
     },
     {
       "id": "15-000-hn-recommended-books",
@@ -3393,7 +3383,7 @@
       ],
       "outreach_angle": "Introduce a focused value proposition tailored to 15,000 HN-recommended books,'s Indie AI SaaS product positioning.",
       "enrichment_source": "deterministic",
-      "last_scraped_at": "2026-12-21T14:25:01Z"
+      "last_scraped_at": "2026-12-28T15:42:52Z"
     }
   ]
 }
